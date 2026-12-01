@@ -317,7 +317,7 @@
           <line class="st32" x1="400" y1="1564.75" x2="400" y2="1604.75"/>
         </g>
         <g id="main_trails">
-          <path id="route" data-km="3.8" class="Trails" d="M350,140v257.57c0,7.96,3.16,15.59,8.79,21.22l32.42,32.42c5.63,5.63,8.79,13.26,8.79,21.22v285.14c0,7.96,3.16,15.59,8.79,21.22l32.42,32.42c5.63,5.63,8.79,13.26,8.79,21.22v645.14c0,7.96-3.16,15.59-8.79,21.22l-32.42,32.42c-5.63,5.63-8.79,13.26-8.79,21.22v229.57"/>
+          <path id="route" data-km="3.4" class="Trails" d="M350,140v257.57c0,7.96,3.16,15.59,8.79,21.22l32.42,32.42c5.63,5.63,8.79,13.26,8.79,21.22v285.14c0,7.96,3.16,15.59,8.79,21.22l32.42,32.42c5.63,5.63,8.79,13.26,8.79,21.22v645.14c0,7.96-3.16,15.59-8.79,21.22l-32.42,32.42c-5.63,5.63-8.79,13.26-8.79,21.22v229.57"/>
         </g>
         <g id="dirt_trails">
           <path class="st40" d="M400,1749v33"/>
@@ -377,22 +377,22 @@
 <line class="st30" x1="775.7" y1="140" x2="775.7" y2="140"/>
 <line class="st8" x1="765.68" y1="140" x2="29.31" y2="140"/>
 <line class="st30" x1="24.3" y1="140" x2="24.3" y2="140"/>
-<line class="st30" x1="775.7" y1="568.29" x2="775.7" y2="568.29"/>
-<line class="st8" x1="765.68" y1="568.29" x2="29.31" y2="568.29"/>
-<line class="st30" x1="24.3" y1="568.29" x2="24.3" y2="568.29"/>
-<line class="st30" x1="775.7" y1="996.58" x2="775.7" y2="996.58"/>
-<line class="st8" x1="765.68" y1="996.58" x2="29.31" y2="996.58"/>
-<line class="st30" x1="24.3" y1="996.58" x2="24.3" y2="996.58"/>
-<line class="st30" x1="775.7" y1="1442.99" x2="775.7" y2="1442.99"/>
-<line class="st8" x1="765.68" y1="1442.99" x2="29.31" y2="1442.99"/>
-<line class="st30" x1="24.3" y1="1442.99" x2="24.3" y2="1442.99"/>
+<line class="st30" x1="775.7" y1="620.81" x2="775.7" y2="620.81"/>
+<line class="st8" x1="765.68" y1="620.81" x2="29.31" y2="620.81"/>
+<line class="st30" x1="24.3" y1="620.81" x2="24.3" y2="620.81"/>
+<line class="st30" x1="775.7" y1="1101.62" x2="775.7" y2="1101.62"/>
+<line class="st8" x1="765.68" y1="1101.62" x2="29.31" y2="1101.62"/>
+<line class="st30" x1="24.3" y1="1101.62" x2="24.3" y2="1101.62"/>
+<line class="st30" x1="775.7" y1="1582.43" x2="775.7" y2="1582.43"/>
+<line class="st8" x1="765.68" y1="1582.43" x2="29.31" y2="1582.43"/>
+<line class="st30" x1="24.3" y1="1582.43" x2="24.3" y2="1582.43"/>
 </g>
         </g>
         <g id="KM_text">
 <g class="st51" transform="translate(110.94 145.66)"><title>KM 0</title><use xlink:href="#strip-letter-28" x="0"/><use xlink:href="#strip-letter-29" x="10.27"/><use xlink:href="#strip-letter-24" x="27.43"/></g>
-<g class="st51" transform="translate(110.94 573.95)"><title>KM 1</title><use xlink:href="#strip-letter-28" x="0"/><use xlink:href="#strip-letter-29" x="10.27"/><use xlink:href="#strip-letter-25" x="27.43"/></g>
-<g class="st51" transform="translate(110.94 1002.24)"><title>KM 2</title><use xlink:href="#strip-letter-28" x="0"/><use xlink:href="#strip-letter-29" x="10.27"/><use xlink:href="#strip-letter-26" x="27.43"/></g>
-<g class="st51" transform="translate(110.94 1448.65)"><title>KM 3</title><use xlink:href="#strip-letter-28" x="0"/><use xlink:href="#strip-letter-29" x="10.27"/><use xlink:href="#strip-letter-27" x="27.43"/></g>
+<g class="st51" transform="translate(110.94 626.47)"><title>KM 1</title><use xlink:href="#strip-letter-28" x="0"/><use xlink:href="#strip-letter-29" x="10.27"/><use xlink:href="#strip-letter-25" x="27.43"/></g>
+<g class="st51" transform="translate(110.94 1107.28)"><title>KM 2</title><use xlink:href="#strip-letter-28" x="0"/><use xlink:href="#strip-letter-29" x="10.27"/><use xlink:href="#strip-letter-26" x="27.43"/></g>
+<g class="st51" transform="translate(110.94 1588.09)"><title>KM 3</title><use xlink:href="#strip-letter-28" x="0"/><use xlink:href="#strip-letter-29" x="10.27"/><use xlink:href="#strip-letter-27" x="27.43"/></g>
 </g>
         <g id="text">
           <g class="st53" transform="translate(534 898.4)"><title>GLEN RD</title><use xlink:href="#strip-letter-8" x="0"/><use xlink:href="#strip-letter-12" x="6.73"/><use xlink:href="#strip-letter-6" x="12.44"/><use xlink:href="#strip-letter-14" x="18.33"/><use xlink:href="#strip-letter-17" x="28.51"/><use xlink:href="#strip-letter-5" x="35.56"/></g>

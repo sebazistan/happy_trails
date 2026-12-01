@@ -323,7 +323,7 @@
           <line class="st32" x1="350" y1="3736.5" x2="350" y2="3812"/>
         </g>
         <g id="main_trails">
-          <path id="route" data-km="10.9" class="Trails" d="M450,140v2747.57c0,7.96-3.16,15.59-8.79,21.22l-32.42,32.42c-5.63,5.63-8.79,13.26-8.79,21.22v235.14c0,7.96-3.16,15.59-8.79,21.22l-32.42,32.42c-5.63,5.63-8.79,13.26-8.79,21.22v1005.14c0,7.96,3.16,15.59,8.79,21.22l32.42,32.42c5.63,5.63,8.79,13.26,8.79,21.22v272.07"/>
+          <path id="route" data-km="9.1" class="Trails" d="M450,140v2747.57c0,7.96-3.16,15.59-8.79,21.22l-32.42,32.42c-5.63,5.63-8.79,13.26-8.79,21.22v235.14c0,7.96-3.16,15.59-8.79,21.22l-32.42,32.42c-5.63,5.63-8.79,13.26-8.79,21.22v1005.14c0,7.96,3.16,15.59,8.79,21.22l32.42,32.42c5.63,5.63,8.79,13.26,8.79,21.22v272.07"/>
         </g>
         <g id="dirt_trails">
           <path class="st40" d="M450,586v288"/>
@@ -400,50 +400,46 @@
 <line class="st30" x1="775.7" y1="140" x2="775.7" y2="140"/>
 <line class="st8" x1="765.68" y1="140" x2="29.31" y2="140"/>
 <line class="st30" x1="24.3" y1="140" x2="24.3" y2="140"/>
-<line class="st30" x1="775.7" y1="556.41" x2="775.7" y2="556.41"/>
-<line class="st8" x1="765.68" y1="556.41" x2="29.31" y2="556.41"/>
-<line class="st30" x1="24.3" y1="556.41" x2="24.3" y2="556.41"/>
-<line class="st30" x1="775.7" y1="972.82" x2="775.7" y2="972.82"/>
-<line class="st8" x1="765.68" y1="972.82" x2="29.31" y2="972.82"/>
-<line class="st30" x1="24.3" y1="972.82" x2="24.3" y2="972.82"/>
-<line class="st30" x1="775.7" y1="1389.23" x2="775.7" y2="1389.23"/>
-<line class="st8" x1="765.68" y1="1389.23" x2="29.31" y2="1389.23"/>
-<line class="st30" x1="24.3" y1="1389.23" x2="24.3" y2="1389.23"/>
-<line class="st30" x1="775.7" y1="1805.64" x2="775.7" y2="1805.64"/>
-<line class="st8" x1="765.68" y1="1805.64" x2="29.31" y2="1805.64"/>
-<line class="st30" x1="24.3" y1="1805.64" x2="24.3" y2="1805.64"/>
-<line class="st30" x1="775.7" y1="2222.05" x2="775.7" y2="2222.05"/>
-<line class="st8" x1="765.68" y1="2222.05" x2="29.31" y2="2222.05"/>
-<line class="st30" x1="24.3" y1="2222.05" x2="24.3" y2="2222.05"/>
-<line class="st30" x1="775.7" y1="2638.46" x2="775.7" y2="2638.46"/>
-<line class="st8" x1="765.68" y1="2638.46" x2="29.31" y2="2638.46"/>
-<line class="st30" x1="24.3" y1="2638.46" x2="24.3" y2="2638.46"/>
-<line class="st30" x1="775.7" y1="3036.74" x2="775.7" y2="3036.74"/>
-<line class="st8" x1="765.68" y1="3036.74" x2="29.31" y2="3036.74"/>
-<line class="st30" x1="24.3" y1="3036.74" x2="24.3" y2="3036.74"/>
-<line class="st30" x1="775.7" y1="3435.03" x2="775.7" y2="3435.03"/>
-<line class="st8" x1="765.68" y1="3435.03" x2="29.31" y2="3435.03"/>
-<line class="st30" x1="24.3" y1="3435.03" x2="24.3" y2="3435.03"/>
-<line class="st30" x1="775.7" y1="3851.44" x2="775.7" y2="3851.44"/>
-<line class="st8" x1="765.68" y1="3851.44" x2="29.31" y2="3851.44"/>
-<line class="st30" x1="24.3" y1="3851.44" x2="24.3" y2="3851.44"/>
-<line class="st30" x1="775.7" y1="4267.85" x2="775.7" y2="4267.85"/>
-<line class="st8" x1="765.68" y1="4267.85" x2="29.31" y2="4267.85"/>
-<line class="st30" x1="24.3" y1="4267.85" x2="24.3" y2="4267.85"/>
+<line class="st30" x1="775.7" y1="638.78" x2="775.7" y2="638.78"/>
+<line class="st8" x1="765.68" y1="638.78" x2="29.31" y2="638.78"/>
+<line class="st30" x1="24.3" y1="638.78" x2="24.3" y2="638.78"/>
+<line class="st30" x1="775.7" y1="1137.55" x2="775.7" y2="1137.55"/>
+<line class="st8" x1="765.68" y1="1137.55" x2="29.31" y2="1137.55"/>
+<line class="st30" x1="24.3" y1="1137.55" x2="24.3" y2="1137.55"/>
+<line class="st30" x1="775.7" y1="1636.33" x2="775.7" y2="1636.33"/>
+<line class="st8" x1="765.68" y1="1636.33" x2="29.31" y2="1636.33"/>
+<line class="st30" x1="24.3" y1="1636.33" x2="24.3" y2="1636.33"/>
+<line class="st30" x1="775.7" y1="2135.1" x2="775.7" y2="2135.1"/>
+<line class="st8" x1="765.68" y1="2135.1" x2="29.31" y2="2135.1"/>
+<line class="st30" x1="24.3" y1="2135.1" x2="24.3" y2="2135.1"/>
+<line class="st30" x1="775.7" y1="2633.88" x2="775.7" y2="2633.88"/>
+<line class="st8" x1="765.68" y1="2633.88" x2="29.31" y2="2633.88"/>
+<line class="st30" x1="24.3" y1="2633.88" x2="24.3" y2="2633.88"/>
+<line class="st30" x1="775.7" y1="3114.54" x2="775.7" y2="3114.54"/>
+<line class="st8" x1="765.68" y1="3114.54" x2="29.31" y2="3114.54"/>
+<line class="st30" x1="24.3" y1="3114.54" x2="24.3" y2="3114.54"/>
+<line class="st30" x1="775.7" y1="3595.19" x2="775.7" y2="3595.19"/>
+<line class="st8" x1="765.68" y1="3595.19" x2="29.31" y2="3595.19"/>
+<line class="st30" x1="24.3" y1="3595.19" x2="24.3" y2="3595.19"/>
+<line class="st30" x1="775.7" y1="4093.97" x2="775.7" y2="4093.97"/>
+<line class="st8" x1="765.68" y1="4093.97" x2="29.31" y2="4093.97"/>
+<line class="st30" x1="24.3" y1="4093.97" x2="24.3" y2="4093.97"/>
+<line class="st30" x1="775.7" y1="4574.62" x2="775.7" y2="4574.62"/>
+<line class="st8" x1="765.68" y1="4574.62" x2="29.31" y2="4574.62"/>
+<line class="st30" x1="24.3" y1="4574.62" x2="24.3" y2="4574.62"/>
 </g>
         </g>
         <g id="KM_text">
 <g class="st51" transform="translate(110.94 145.66)"><title>KM 0</title><use xlink:href="#strip-letter-32" x="0"/><use xlink:href="#strip-letter-33" x="10.27"/><use xlink:href="#strip-letter-22" x="27.43"/></g>
-<g class="st51" transform="translate(110.94 562.07)"><title>KM 1</title><use xlink:href="#strip-letter-32" x="0"/><use xlink:href="#strip-letter-33" x="10.27"/><use xlink:href="#strip-letter-23" x="27.43"/></g>
-<g class="st51" transform="translate(110.94 978.48)"><title>KM 2</title><use xlink:href="#strip-letter-32" x="0"/><use xlink:href="#strip-letter-33" x="10.27"/><use xlink:href="#strip-letter-24" x="27.43"/></g>
-<g class="st51" transform="translate(110.94 1394.89)"><title>KM 3</title><use xlink:href="#strip-letter-32" x="0"/><use xlink:href="#strip-letter-33" x="10.27"/><use xlink:href="#strip-letter-25" x="27.43"/></g>
-<g class="st51" transform="translate(110.94 1811.3)"><title>KM 4</title><use xlink:href="#strip-letter-32" x="0"/><use xlink:href="#strip-letter-33" x="10.27"/><use xlink:href="#strip-letter-26" x="27.43"/></g>
-<g class="st51" transform="translate(110.94 2227.71)"><title>KM 5</title><use xlink:href="#strip-letter-32" x="0"/><use xlink:href="#strip-letter-33" x="10.27"/><use xlink:href="#strip-letter-27" x="27.43"/></g>
-<g class="st51" transform="translate(110.94 2644.12)"><title>KM 6</title><use xlink:href="#strip-letter-32" x="0"/><use xlink:href="#strip-letter-33" x="10.27"/><use xlink:href="#strip-letter-28" x="27.43"/></g>
-<g class="st51" transform="translate(110.94 3042.4)"><title>KM 7</title><use xlink:href="#strip-letter-32" x="0"/><use xlink:href="#strip-letter-33" x="10.27"/><use xlink:href="#strip-letter-29" x="27.43"/></g>
-<g class="st51" transform="translate(110.94 3440.69)"><title>KM 8</title><use xlink:href="#strip-letter-32" x="0"/><use xlink:href="#strip-letter-33" x="10.27"/><use xlink:href="#strip-letter-30" x="27.43"/></g>
-<g class="st51" transform="translate(110.94 3857.1)"><title>KM 9</title><use xlink:href="#strip-letter-32" x="0"/><use xlink:href="#strip-letter-33" x="10.27"/><use xlink:href="#strip-letter-31" x="27.43"/></g>
-<g class="st51" transform="translate(110.94 4273.51)"><title>KM 10</title><use xlink:href="#strip-letter-32" x="0"/><use xlink:href="#strip-letter-33" x="10.27"/><use xlink:href="#strip-letter-23" x="27.43"/><use xlink:href="#strip-letter-22" x="36.27"/></g>
+<g class="st51" transform="translate(110.94 644.44)"><title>KM 1</title><use xlink:href="#strip-letter-32" x="0"/><use xlink:href="#strip-letter-33" x="10.27"/><use xlink:href="#strip-letter-23" x="27.43"/></g>
+<g class="st51" transform="translate(110.94 1143.21)"><title>KM 2</title><use xlink:href="#strip-letter-32" x="0"/><use xlink:href="#strip-letter-33" x="10.27"/><use xlink:href="#strip-letter-24" x="27.43"/></g>
+<g class="st51" transform="translate(110.94 1641.99)"><title>KM 3</title><use xlink:href="#strip-letter-32" x="0"/><use xlink:href="#strip-letter-33" x="10.27"/><use xlink:href="#strip-letter-25" x="27.43"/></g>
+<g class="st51" transform="translate(110.94 2140.76)"><title>KM 4</title><use xlink:href="#strip-letter-32" x="0"/><use xlink:href="#strip-letter-33" x="10.27"/><use xlink:href="#strip-letter-26" x="27.43"/></g>
+<g class="st51" transform="translate(110.94 2639.54)"><title>KM 5</title><use xlink:href="#strip-letter-32" x="0"/><use xlink:href="#strip-letter-33" x="10.27"/><use xlink:href="#strip-letter-27" x="27.43"/></g>
+<g class="st51" transform="translate(110.94 3120.2)"><title>KM 6</title><use xlink:href="#strip-letter-32" x="0"/><use xlink:href="#strip-letter-33" x="10.27"/><use xlink:href="#strip-letter-28" x="27.43"/></g>
+<g class="st51" transform="translate(110.94 3600.85)"><title>KM 7</title><use xlink:href="#strip-letter-32" x="0"/><use xlink:href="#strip-letter-33" x="10.27"/><use xlink:href="#strip-letter-29" x="27.43"/></g>
+<g class="st51" transform="translate(110.94 4099.63)"><title>KM 8</title><use xlink:href="#strip-letter-32" x="0"/><use xlink:href="#strip-letter-33" x="10.27"/><use xlink:href="#strip-letter-30" x="27.43"/></g>
+<g class="st51" transform="translate(110.94 4580.28)"><title>KM 9</title><use xlink:href="#strip-letter-32" x="0"/><use xlink:href="#strip-letter-33" x="10.27"/><use xlink:href="#strip-letter-31" x="27.43"/></g>
 </g>
         <g id="text">
           <g class="st53" transform="translate(534 1330.9)"><title>MORNINGSIDE AVE</title><use xlink:href="#strip-letter-11" x="0"/><use xlink:href="#strip-letter-13" x="8.76"/><use xlink:href="#strip-letter-15" x="15.59"/><use xlink:href="#strip-letter-12" x="22.64"/><use xlink:href="#strip-letter-8" x="30"/><use xlink:href="#strip-letter-12" x="33.57"/><use xlink:href="#strip-letter-6" x="40.92"/><use xlink:href="#strip-letter-16" x="47.65"/><use xlink:href="#strip-letter-8" x="54.2"/><use xlink:href="#strip-letter-3" x="57.77"/><use xlink:href="#strip-letter-4" x="64.74"/><use xlink:href="#strip-letter-0" x="73.45"/><use xlink:href="#strip-letter-19" x="80.36"/><use xlink:href="#strip-letter-4" x="86.84"/></g>
