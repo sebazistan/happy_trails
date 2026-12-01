@@ -44,6 +44,7 @@ window.HappyTrailsCards = function (opts) {
     cardGrowsAbove:     620,
     cardGrowsFrom:      1100,
     cardMinLines:       3,
+    pageSwipe:          30,
     cardsCanBeClosed:   true,
     compareClickToMove: true,
     compareStartsAt:    50,
@@ -285,7 +286,8 @@ window.HappyTrailsCards = function (opts) {
           '<div class="tm-slideCaption"></div>' +
           "<h2>" + s.title + "</h2>" +
         "</div>" +
-        '<div class="tm-textwindow"><div class="tm-textpages">' + paragraphsFor(s) + "</div></div>" +
+        '<div class="tm-textwindow"><div class="tm-textpages">' + paragraphsFor(s) + "</div>" +
+        '<div class="tm-pageDots" aria-hidden="true"></div></div>' +
         '<div class="tm-pager">' +
           '<button class="tm-prevpage" type="button" title="' + WORDS.previousPage +
           '" aria-label="' + WORDS.previousPage + '">' +
@@ -355,6 +357,7 @@ window.HappyTrailsCards = function (opts) {
     wireBuffering(card);
     card.querySelector(".tm-prevpage").addEventListener("click", () => showPage(card, card.pageAt - 1));
     card.querySelector(".tm-nextpage").addEventListener("click", () => showPage(card, card.pageAt + 1));
+    swipePages(card);
     return card;
   });
   function wireBuffering(card) {
@@ -575,6 +578,27 @@ window.HappyTrailsCards = function (opts) {
     card.querySelector(".tm-textpages").style.transform = "translateY(" + (-at * card.pageHeight) + "px)";
     card.querySelector(".tm-prevpage").disabled = at === 0;
     card.querySelector(".tm-nextpage").disabled = at >= card.pageCount - 1;
+    const win = card.querySelector(".tm-textwindow");
+    win.classList.toggle("is-paged", card.pageCount > 1);
+    win.classList.toggle("has-more", at < card.pageCount - 1);
+    const dots = win.querySelector(".tm-pageDots");
+    if (dots.childElementCount !== card.pageCount) {
+      dots.innerHTML = card.pageCount > 1 ? new Array(card.pageCount + 1).join("<i></i>") : "";
+    }
+    Array.prototype.forEach.call(dots.children, (dot, n) => dot.classList.toggle("is-on", n === at));
+  }
+  function swipePages(card) {
+    const win = card.querySelector(".tm-textwindow");
+    let from = null;
+    win.addEventListener("touchstart", e => {
+      from = card.pageCount > 1 && e.touches.length === 1 ? e.touches[0].clientY : null;
+    }, { passive: true });
+    win.addEventListener("touchend", e => {
+      if (from === null) return;
+      const moved = e.changedTouches[0].clientY - from;
+      from = null;
+      if (Math.abs(moved) >= SETTINGS.pageSwipe) showPage(card, card.pageAt + (moved < 0 ? 1 : -1));
+    }, { passive: true });
   }
   cards.forEach(measurePages);
   addEventListener("resize", () => cards.forEach(measurePages));

@@ -14,7 +14,7 @@ if (!PAGE || !PAGE.WAYPOINTS) {
   return;
 }
 const DEFAULTS = {
-  version: "7.3",
+  version: "7.4",
   artwork: "inline",
   mapSize: null,
   paperSetsBackdrop: true,
@@ -187,6 +187,7 @@ const DEFAULTS = {
   settleAfterMs: 1800,
   settleMs:      800,
   leaders: true,
+  leadersOnPhone: true,
   leaderInAt: 0.96,
   leaderOutAt: 0.92,
   leaderDrawMs: 420,
@@ -570,7 +571,7 @@ function writeTrailLinks() {
   });
   const wanted = links.filter(link => link && link.href);
   el("links").innerHTML = wanted.map(link =>
-    '<a href="' + link.href + '"' +
+    '<a class="tm-link-' + (link.icon || "plain") + '" href="' + link.href + '"' +
     (link.download ? ' download' : '') +
     (link.newTab ? ' target="_blank" rel="noopener"' : '') +
     '>' + (link.icon === "back" ? icon("back") : "") + link.label +
@@ -1173,6 +1174,7 @@ function start() {
       const useFlat = !showPhoto;
       flatPicture.style.display = useFlat ? "" : "none";
       mapSvg.style.visibility   = useFlat ? "hidden" : "";
+      switchedArt().forEach(node => { node.style.visibility = useFlat ? "visible" : ""; });
     }
     document.body.classList.toggle("tm-satellite", showPhoto);
     if (lensAt < 0.9995) untangleSoon();
@@ -1200,13 +1202,29 @@ function start() {
     rail.style.setProperty("--rail-drop", Math.max(0, Math.round(lowest - here.top)) + "px");
   }
   let flatPicture = null;
+  const switchedArt = () => wishfulArt.concat(stops
+    .filter(s => s.kind === "wishful" && s.marker).map(s => s.marker));
+  let flattening  = false;
   function flattenArtwork() {
-    if (!SETTINGS.flattenOnPhone || !isPhone() || !mapSvg || flatPicture) return;
+    if (!SETTINGS.flattenOnPhone || !isPhone() || !mapSvg || flatPicture || flattening) return;
     const wouldBe = SETTINGS.flattenWidth * SETTINGS.flattenWidth * mapH / mapW;
     if (wouldBe > SETTINGS.flattenMostPixels) return;
+    flattening = true;
+    const keepOut = [];
+    const switched = switchedArt();
+    mapSvg.querySelectorAll("[id]").forEach(node => {
+      const look = getComputedStyle(node);
+      if (switched.indexOf(node) >= 0 ||
+          look.visibility === "hidden" || look.display === "none") {
+        keepOut.push([node, node.style.display]);
+      }
+    });
+    keepOut.forEach(([node]) => { node.style.display = "none"; });
     let source;
     try { source = new XMLSerializer().serializeToString(mapSvg); }
-    catch (e) { return; }
+    catch (e) { source = null; }
+    keepOut.forEach(([node, was]) => { node.style.display = was; });
+    if (!source) return;
     const url = URL.createObjectURL(new Blob([source], { type: "image/svg+xml" }));
     const drawing = new Image();
     drawing.onload = () => {
@@ -1957,12 +1975,14 @@ function start() {
     }
     const stop = i >= 0 ? stops[i] : null;
     leaderPen.draw({
-      ring:  stop ? stop.chip : null,
+      ring:  stop ? (isPhone() && stop.tag && stop.tag.querySelector(".tm-tag") ||
+                     stop.chip) : null,
       card:  i >= 0 ? cards[i] : null,
       key:   i,
       shown: shown,
       wishful: stop ? stop.kind === "wishful" : false,
-      hidden: !SETTINGS.leaders || isPhone() || bigOn()
+      hidden: !SETTINGS.leaders || (isPhone() && !SETTINGS.leadersOnPhone) ||
+              aCardFillsTheScreen()
     });
   }
   function pageAtStop(i) {
