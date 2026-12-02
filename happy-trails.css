@@ -3606,27 +3606,41 @@ body.page-trail #tm-links a .tm-linkIcon{ width:18px; height:18px; opacity:1; }
     --shade-top:     0;
   }
 }
-body.page-trail{
-  --zoom-block: calc(var(--stepper-size) + var(--corner-inset) * 2);
+body.page-trail,
+body.page-map{
+  --zoom-block: calc(var(--stepper-size) + var(--zoom-gap) * 2);
 }
-body.page-trail #tm-zoom{
-  padding:var(--corner-inset);
+body.page-trail #tm-zoom,
+body.page-map #ht-controls{
+  padding:var(--zoom-gap); gap:var(--zoom-gap);
   border-radius:calc(var(--zoom-block) / 2);
   background:var(--panel);
   box-shadow:inset 0 0 0 1px var(--panel-edge), var(--button-shadow);
   -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px);
 }
 body.page-trail #tm-zoomFit{ display:none; }
-body.page-trail .tm-zoomBtn{
+body.page-trail .tm-zoomBtn,
+body.page-map .ht-control{
+  width:var(--stepper-size); height:var(--stepper-size);
   color:var(--over-veil-ink); background:rgba(255,255,255,.12);
   border:0; box-shadow:none; -webkit-backdrop-filter:none; backdrop-filter:none;
 }
-body.page-trail .tm-zoomBtn:hover:not(:disabled){ color:#fff; background:rgba(255,255,255,.24); }
-body.page-trail .tm-zoomBtn:disabled{ opacity:1; background:transparent; }
-body.page-trail .tm-zoomBtn:disabled svg{ opacity:var(--stepper-off); }
+body.page-trail .tm-zoomBtn:hover:not(:disabled),
+body.page-map .ht-control:hover:not(:disabled){ color:#fff; background:rgba(255,255,255,.24); }
+body.page-trail .tm-zoomBtn:disabled,
+body.page-map .ht-control:disabled{ opacity:1; background:transparent; color:var(--over-veil-ink); }
+body.page-trail .tm-zoomBtn:disabled svg,
+body.page-map .ht-control:disabled svg{ opacity:var(--stepper-off); }
+body.page-map .ht-control svg{ width:54%; height:54%; stroke-width:1.9; }
+body.page-map .ht-control .ht-11{ font-size:9.5px; }
+body.page-map #ht-zoomLevel{
+  margin:0; padding:2px 0 3px;
+  background:none; border:0; -webkit-backdrop-filter:none; backdrop-filter:none;
+  font-size:10px; color:var(--text-quiet);
+}
 @media (min-width:861px){
   body.page-trail #tm-zoom{
-    bottom:calc(var(--band-bottom) + var(--stepper-drop) - var(--corner-inset));
+    bottom:calc(var(--band-bottom) + var(--stepper-drop) - var(--zoom-gap));
   }
 }
 @media (max-width:860px){
