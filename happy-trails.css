@@ -97,11 +97,10 @@ body :is(#ht-brand, #tm-barBrand,
   --stepper-edge:      rgba(255,255,255,.16);
   --stepper-ink:       rgba(255,255,255,.78);
   --stepper-off:       .28;
-  --zoom-gap:           8px;
+  --zoom-gap:           4px;
   --untangle-move:     .3s;
   --copy-height:       26px;
   --copy-inset:        16px;
-  --zoom-phone-drop:   96px;
   --cross-bg:          rgba(38,86,140,.86);
   --cross-bg-hover:    rgba(52,112,178,.96);
   --cross-wish-bg:       rgba(104,42,140,.86);
@@ -3127,7 +3126,7 @@ body.page-wishful{
     backdrop-filter:blur(var(--peek-blur)) saturate(1.1);
   }
   body.page-trail #tm-zoom{
-    top:calc(var(--bar-height) + var(--zoom-phone-drop));
+    top:calc(var(--bar-height) + var(--band-top) + var(--compass-drop));
     bottom:auto;
     flex-direction:column;
   }
@@ -3607,6 +3606,29 @@ body.page-trail #tm-links a .tm-linkIcon{ width:18px; height:18px; opacity:1; }
     --shade-top:     0;
   }
 }
+body.page-trail{
+  --zoom-block: calc(var(--stepper-size) + var(--corner-inset) * 2);
+}
+body.page-trail #tm-zoom{
+  padding:var(--corner-inset);
+  border-radius:calc(var(--zoom-block) / 2);
+  background:var(--panel);
+  box-shadow:inset 0 0 0 1px var(--panel-edge), var(--button-shadow);
+  -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px);
+}
+body.page-trail #tm-zoomFit{ display:none; }
+body.page-trail .tm-zoomBtn{
+  color:var(--over-veil-ink); background:rgba(255,255,255,.12);
+  border:0; box-shadow:none; -webkit-backdrop-filter:none; backdrop-filter:none;
+}
+body.page-trail .tm-zoomBtn:hover:not(:disabled){ color:#fff; background:rgba(255,255,255,.24); }
+body.page-trail .tm-zoomBtn:disabled{ opacity:1; background:transparent; }
+body.page-trail .tm-zoomBtn:disabled svg{ opacity:var(--stepper-off); }
+@media (min-width:861px){
+  body.page-trail #tm-zoom{
+    bottom:calc(var(--band-bottom) + var(--stepper-drop) - var(--corner-inset));
+  }
+}
 @media (max-width:860px){
   body.page-trail{
     --corner-block:   44px;
@@ -3618,7 +3640,6 @@ body.page-trail #tm-links a .tm-linkIcon{ width:18px; height:18px; opacity:1; }
   body.page-trail #tm-brand{ max-width:calc(100% - 56px); }
   body.page-trail #tm-links a:not(.tm-link-back){ display:none; }
   body.page-trail #tm-brand:has(#tm-links a:not(.tm-link-back)){ padding-right:var(--corner-pad-end); }
-  body.page-trail #tm-zoomFit{ display:none; }
   body.page-trail #tm-stepCount{
     background:none; border-color:transparent; padding-left:4px; padding-right:4px;
     -webkit-backdrop-filter:none; backdrop-filter:none;
