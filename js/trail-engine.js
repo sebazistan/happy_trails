@@ -574,6 +574,7 @@ function writeTrailLinks() {
   const wanted = links.filter(link => link && link.href);
   el("links").innerHTML = wanted.map(link =>
     '<a class="tm-link-' + (link.icon || "plain") + '" href="' + link.href + '"' +
+    ' title="' + link.label + '"' +
     (link.download ? ' download' : '') +
     (link.newTab ? ' target="_blank" rel="noopener"' : '') +
     '>' + (link.icon === "back" ? icon("back") : "") + link.label +
