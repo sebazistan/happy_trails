@@ -11,6 +11,7 @@
     leaderBelow: 11,
     leaderClear: 3,
     leaderDrop: 54,
+    leaderLeave: "down",
     leaderGap: 0,
     leaderShortest: 14,
     leaderCardLeast: 20,
@@ -159,8 +160,24 @@
       var way = to.y < middle.y ? -1 : 1;
       var from = { x: middle.x, y: middle.y + way * clearY };
       var beyond = (to.y - from.y) * way > 2;
-      var corner = (side <= 1 && beyond) ? { x: from.x, y: to.y }
-                                         : { x: to.x,   y: from.y };
+      var bends = [(side <= 1 && beyond) ? { x: from.x, y: to.y }
+                                         : { x: to.x,   y: from.y }];
+      var toward = to.x > middle.x ? 1 : -1;
+      var runsWith = function (vx, vy) {
+        return ((what && what.trail) || []).reduce(function (most, t) {
+          return Math.max(most, vx * t.x + vy * t.y);
+        }, -1);
+      };
+      if (S.leaderLeave === "slant" && side <= 1 && beyond &&
+          runsWith(toward * Math.SQRT1_2, way * Math.SQRT1_2) <= runsWith(0, way)) {
+        var out45 = clearY / Math.SQRT2;
+        from = { x: middle.x + toward * out45, y: middle.y + way * out45 };
+        var fall = Math.abs(to.y - from.y);
+        var room = Math.max(0, Math.abs(to.x - from.x) - 2 * S.leaderCorner);
+        var slant = Math.min(fall, room);
+        var off = { x: from.x + toward * slant, y: from.y + way * slant };
+        bends = slant < fall ? [off, { x: off.x, y: to.y }] : [off];
+      }
       var under = from.x > L && from.x < R && from.y > T && from.y < B;
       var hugging = Math.hypot(to.x - middle.x, to.y - middle.y) < outside;
       var run = Math.hypot(to.x - from.x, to.y - from.y);
@@ -169,21 +186,23 @@
         return;
       }
       var at = function (q) { return q.x.toFixed(1) + " " + q.y.toFixed(1); };
-      var legA = Math.hypot(corner.x - from.x, corner.y - from.y);
-      var legB = Math.hypot(to.x - corner.x, to.y - corner.y);
-      var r = Math.min(S.leaderCorner, legA / 2, legB / 2);
-      var d;
-      if (r < 1) {
-        d = "M" + at(from) + " L" + at(to);
-      } else {
-        var into = { x: corner.x + (from.x - corner.x) / legA * r,
-                     y: corner.y + (from.y - corner.y) / legA * r };
-        var outOf = { x: corner.x + (to.x - corner.x) / legB * r,
-                      y: corner.y + (to.y - corner.y) / legB * r };
-        d = "M" + at(from) + " L" + at(into) +
-            " Q" + at(corner) + " " + at(outOf) +
-            " L" + at(to);
+      var pts = [from];
+      bends.concat([to]).forEach(function (q) {
+        var last = pts[pts.length - 1];
+        if (Math.hypot(q.x - last.x, q.y - last.y) > 0.5) pts.push(q);
+      });
+      var d = "M" + at(pts[0]);
+      for (var n = 1; n < pts.length - 1; n++) {
+        var p = pts[n - 1], c = pts[n], q = pts[n + 1];
+        var legA = Math.hypot(c.x - p.x, c.y - p.y);
+        var legB = Math.hypot(q.x - c.x, q.y - c.y);
+        var r = Math.min(S.leaderCorner, legA / 2, legB / 2);
+        if (r < 1) { d += " L" + at(c); continue; }
+        d += " L" + at({ x: c.x + (p.x - c.x) / legA * r, y: c.y + (p.y - c.y) / legA * r }) +
+             " Q" + at(c) + " " +
+             at({ x: c.x + (q.x - c.x) / legB * r, y: c.y + (q.y - c.y) / legB * r });
       }
+      d += " L" + at(pts[pts.length - 1]);
       if (line.getAttribute("d") !== d) {
         line.setAttribute("d", d);
         if (curtain) curtain.setAttribute("d", d);

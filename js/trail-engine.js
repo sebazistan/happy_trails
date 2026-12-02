@@ -201,6 +201,8 @@ const DEFAULTS = {
   leaderStickStill: 7,
   leaderGone: 0.18,
   leaderDrop: 84,
+  leaderLeave: "slant",
+  leaderTrailLook: 60,
   leaderGap: 0,
   leaderCorner: 26,
   leaderDash: 6,
@@ -1981,9 +1983,24 @@ function start() {
       key:   i,
       shown: shown,
       wishful: stop ? stop.kind === "wishful" : false,
+      trail: stop && !isPhone() ? trailWaysAt(stop) : null,
       hidden: !SETTINGS.leaders || (isPhone() && !SETTINGS.leadersOnPhone) ||
               aCardFillsTheScreen()
     });
+  }
+  function trailWaysAt(stop) {
+    if (stop.trailWays !== undefined) return stop.trailWays;
+    const here = pointAt(stop.distance);
+    let ways = null;
+    if (Math.hypot(here.x - stop.x, here.y - stop.y) < 3) {
+      ways = [-1, 1].map(sign => {
+        const there = pointAt(stop.distance + sign * SETTINGS.leaderTrailLook);
+        const dx = there.x - here.x, dy = there.y - here.y, n = Math.hypot(dx, dy);
+        return n > 1 ? { x: dx / n, y: dy / n } : null;
+      }).filter(Boolean);
+    }
+    stop.trailWays = ways;
+    return ways;
   }
   function pageAtStop(i) {
     const at = (walkFrom + stops[i].fraction) / pageSpan;
