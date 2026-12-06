@@ -1,9 +1,9 @@
 <!doctype html>
-<!-- Happy Trails v9.21 — built 2026-12-05 20:36 -->
+<!-- Happy Trails v9.22 — built 2026-12-06 17:24 -->
 <html lang="en">
 <!-- ═════════════════════════════════════════════════════════════════════════════
      Yellow Creek — a trail page
-     version 1.0   (PLACEHOLDER)
+     version 1.1   (PLACEHOLDER)
 
      Everything here is temporary except its shape. The map is
      drawn, not surveyed; the stops sit at plausible places along
@@ -28,15 +28,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Yellow Creek — Happy Trails</title>
 <meta name="description" content="A short ravine trail north from the Brickworks under the Rosedale bridges, almost entirely hidden from the streets above it.">
-<link rel="stylesheet" href="happy-trails.css?v=9.21">
+<link rel="stylesheet" href="happy-trails.css?v=9.22">
 <!-- how this page looks when someone shares the link, and in a browser tab.
      The image is 1200x630, which is the shape every one of them crops to.
      The addresses have to be absolute: a relative og:image is ignored by most
      scrapers, so a preview that looks right locally comes out blank in Slack.
      They are all built from BASE in paths.py — change it there. -->
-<link rel="icon" href="favicon.svg?v=9.21" type="image/svg+xml">
-<link rel="alternate icon" href="favicon-32.png?v=9.21" sizes="32x32">
-<link rel="apple-touch-icon" href="favicon-180.png?v=9.21">
+<link rel="icon" href="favicon.svg?v=9.22" type="image/svg+xml">
+<link rel="alternate icon" href="favicon-32.png?v=9.22" sizes="32x32">
+<link rel="apple-touch-icon" href="favicon-180.png?v=9.22">
 <meta name="theme-color" content="#1d2124">
 <link rel="canonical" href="https://happytrailstoronto.com/yellow-creek.html">
 <meta property="og:type" content="website">
@@ -53,7 +53,7 @@
 <meta name="twitter:image" content="https://happytrailstoronto.com/social/yellow-creek.jpg">
 <!-- Counting visits. Inert until analytics.js names a provider —
      one file, one line, every page. -->
-<script src="js/analytics.js?v=9.21" defer></script>
+<script src="js/analytics.js?v=9.22" defer></script>
 </head>
 <body>
 
@@ -66,7 +66,7 @@
    Only what differs from the defaults in trail-engine.js.                  */
 
 const SETTINGS = {
-  version:        "1.0",
+  version:        "1.1",
   trailLength:    3.4,
   mediaFolder:    "waypoint media/yellow creek/",
   mapFile:        "maps/yellow-creek-map.svg",
@@ -107,7 +107,7 @@ const WAYPOINTS = [
     marker: "#wp-1",
     title:  "The Brickworks",
     metres: 96,
-    north:  0,
+    north:  -50,
     mapLink: "https://www.google.com/maps/@43.7,-79.4,17z",
     media:  [
                { src: "watercolor/yellow (1).jpg", caption: "" },
@@ -120,7 +120,7 @@ const WAYPOINTS = [
     marker: "#wp-2",
     title:  "Mount Pleasant",
     metres: 113,
-    north:  0,
+    north:  -65,
     mapLink: "https://www.google.com/maps/@43.7,-79.4,17z",
     media:  [
                { src: "watercolor/yellow (2).jpg", caption: "" },
@@ -133,7 +133,7 @@ const WAYPOINTS = [
     marker: "#wp-3",
     title:  "Rosedale bridges",
     metres: 130,
-    north:  0,
+    north:  -124,
     mapLink: "https://www.google.com/maps/@43.7,-79.4,17z",
     kind:   "wishful",  cost: "",  priority: "",
     media:  [
@@ -147,7 +147,7 @@ const WAYPOINTS = [
     marker: "#wp-4",
     title:  "St Clair",
     metres: 147,
-    north:  0,
+    north:  -140,
     mapLink: "https://www.google.com/maps/@43.7,-79.4,17z",
     media:  [
                { src: "watercolor/yellow (1).jpg", caption: "" },
@@ -713,30 +713,30 @@ window.TRAIL_PAGE = { SETTINGS: SETTINGS, WORDS: WORDS, WAYPOINTS: WAYPOINTS,
      there is one card on the site rather than two that drift apart.
      trail-engine.js is everything else a trail page does, and it asks for the
      card the moment it runs, so the card has to be loaded first. -->
-<script src="icons/dials.js?v=9.21"></script>   <!-- the dial drawings icon-life.js animates -->
-<script src="js/icon-life.js?v=9.21"></script>
-<script src="js/waypoint-card.js?v=9.21"></script>
+<script src="icons/dials.js?v=9.22"></script>   <!-- the dial drawings icon-life.js animates -->
+<script src="js/icon-life.js?v=9.22"></script>
+<script src="js/waypoint-card.js?v=9.22"></script>
 <!-- the line from a card to its place on the map. The main map draws the same
      one, from the same file, so the two cannot drift apart. -->
-<script src="js/leader-line.js?v=9.21"></script>
-<script src="js/trail-engine.js?v=9.21"></script>
+<script src="js/leader-line.js?v=9.22"></script>
+<script src="js/trail-engine.js?v=9.22"></script>
 <!-- Neither of these is needed to read a trail, and neither can break one:
      both wait for the engine to say it is ready and reach it only through
      window.TRAIL. Drop either <script> and the page loses that one feature
      and nothing else. -->
-<script src="js/tour-pace.js?v=9.21"></script>
-<script src="js/tour-edge.js?v=9.21"></script>
-<script src="js/remembers.js?v=9.21"></script>
-<script src="js/trail-graph.js?v=9.21"></script>
+<script src="js/tour-pace.js?v=9.22"></script>
+<script src="js/tour-edge.js?v=9.22"></script>
+<script src="js/remembers.js?v=9.22"></script>
+<script src="js/trail-graph.js?v=9.22"></script>
 <!-- THE PEOPLE ON THE TRAIL. players.js holds the drawings, inlined rather
      than fetched because fetch() does not work on file:// and this site is
      checked by double-clicking; player-rig.js is what makes a drawing move.
      Both are silent on their own — nothing happens until somebody asks for a
      player by name, and the rider on the compass is the only one who does yet.
      It asks TRAIL for the walk; nothing in the engine knows it exists. -->
-<script src="js/players.js?v=9.21"></script>
-<script src="js/player-rig.js?v=9.21"></script>
-<script src="js/cyclist.js?v=9.21"></script>
-<script src="js/autoplay.js?v=9.21"></script>
+<script src="js/players.js?v=9.22"></script>
+<script src="js/player-rig.js?v=9.22"></script>
+<script src="js/cyclist.js?v=9.22"></script>
+<script src="js/autoplay.js?v=9.22"></script>
 </body>
 </html>

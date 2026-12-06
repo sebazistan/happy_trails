@@ -1,9 +1,9 @@
 <!doctype html>
-<!-- Happy Trails v9.21 — built 2026-12-05 20:36 -->
+<!-- Happy Trails v9.22 — built 2026-12-06 17:24 -->
 <html lang="en">
 <!-- ═════════════════════════════════════════════════════════════════════════════
      Waterfront — a trail page
-     version 2.9   (PLACEHOLDER)
+     version 2.10   (PLACEHOLDER)
 
      Everything here is temporary except its shape. The map is
      drawn, not surveyed; the stops sit at plausible places along
@@ -28,15 +28,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Waterfront — Happy Trails</title>
 <meta name="description" content="The lake shore from end to end. Flat, busy, and the spine that every other trail in the city eventually connects to.">
-<link rel="stylesheet" href="happy-trails.css?v=9.21">
+<link rel="stylesheet" href="happy-trails.css?v=9.22">
 <!-- how this page looks when someone shares the link, and in a browser tab.
      The image is 1200x630, which is the shape every one of them crops to.
      The addresses have to be absolute: a relative og:image is ignored by most
      scrapers, so a preview that looks right locally comes out blank in Slack.
      They are all built from BASE in paths.py — change it there. -->
-<link rel="icon" href="favicon.svg?v=9.21" type="image/svg+xml">
-<link rel="alternate icon" href="favicon-32.png?v=9.21" sizes="32x32">
-<link rel="apple-touch-icon" href="favicon-180.png?v=9.21">
+<link rel="icon" href="favicon.svg?v=9.22" type="image/svg+xml">
+<link rel="alternate icon" href="favicon-32.png?v=9.22" sizes="32x32">
+<link rel="apple-touch-icon" href="favicon-180.png?v=9.22">
 <meta name="theme-color" content="#1d2124">
 <link rel="canonical" href="https://happytrailstoronto.com/waterfront.html">
 <meta property="og:type" content="website">
@@ -53,7 +53,7 @@
 <meta name="twitter:image" content="https://happytrailstoronto.com/social/waterfront.jpg">
 <!-- Counting visits. Inert until analytics.js names a provider —
      one file, one line, every page. -->
-<script src="js/analytics.js?v=9.21" defer></script>
+<script src="js/analytics.js?v=9.22" defer></script>
 </head>
 <body>
 
@@ -66,7 +66,7 @@
    Only what differs from the defaults in trail-engine.js.                  */
 
 const SETTINGS = {
-  version:        "2.9",
+  version:        "2.10",
   trailLength:    19.4,
   mediaFolder:    "waypoint media/waterfront/",
   mapFile:        "maps/waterfront-map.svg",
@@ -110,7 +110,7 @@ const WAYPOINTS = [
     marker: "#wp-1",
     title:  "Humber Bay",
     metres: 76,
-    north:  0,
+    north:  127,
     mapLink: "https://www.google.com/maps/@43.739679,-79.264081,17z",
     media:  [
                { src: "watercolor/waterfront (11).jpg", caption: "" },
@@ -123,7 +123,7 @@ const WAYPOINTS = [
     marker: "#wp-2",
     title:  "Sunnyside",
     metres: 76,
-    north:  0,
+    north:  66,
     isMainMapFeatured: true,
     mapLink: "https://www.google.com/maps/@43.818048,-79.373461,17z",
     media:  [
@@ -137,7 +137,7 @@ const WAYPOINTS = [
     marker: "#wp-3",
     title:  "Sunnyside pinch",
     metres: 76,
-    north:  0,
+    north:  90,
     mapLink: "https://www.google.com/maps/@43.625824,-79.462345,17z",
     kind:   "wishful",  cost: "high",  priority: "high",
     media:  [
@@ -151,7 +151,7 @@ const WAYPOINTS = [
     marker: "#wp-4",
     title:  "Bathurst Quay",
     metres: 76,
-    north:  0,
+    north:  111,
     mapLink: "https://www.google.com/maps/@43.715945,-79.428525,17z",
     media:  [
                { src: "watercolor/waterfront (10).jpg", caption: "" },
@@ -164,7 +164,7 @@ const WAYPOINTS = [
     marker: "#wp-5",
     title:  "Sugar Beach",
     metres: 76,
-    north:  0,
+    north:  109,
     isMainMapFeatured: true,
     mapLink: "https://www.google.com/maps/@43.700305,-79.589144,17z",
     media:  [
@@ -178,7 +178,7 @@ const WAYPOINTS = [
     marker: "#wp-6",
     title:  "Cherry Street",
     metres: 76,
-    north:  0,
+    north:  103,
     mapLink: "https://www.google.com/maps/@43.742573,-79.316387,17z",
     media:  [
                { src: "watercolor/waterfront (7).jpg", caption: "" } ],
@@ -189,7 +189,7 @@ const WAYPOINTS = [
     marker: "#wp-7",
     title:  "Cherry Street link",
     metres: 76,
-    north:  0,
+    north:  119,
     mapLink: "https://www.google.com/maps/@43.599566,-79.284122,17z",
     kind:   "wishful",  cost: "medium",  priority: "high",
     media:  [
@@ -203,7 +203,7 @@ const WAYPOINTS = [
     marker: "#wp-8",
     title:  "Gardiner squeeze",
     metres: 76,
-    north:  0,
+    north:  118,
     mapLink: "https://www.google.com/maps/@43.727300,-79.585138,17z",
     kind:   "wishful",  cost: "high",  priority: "high",
     media:  [
@@ -217,7 +217,7 @@ const WAYPOINTS = [
     marker: "#wp-9",
     title:  "Ashbridges",
     metres: 76,
-    north:  0,
+    north:  104,
     mapLink: "https://www.google.com/maps/@43.695165,-79.440883,17z",
     media:  [
                { src: "watercolor/waterfront (10).jpg", caption: "Wide and fast again" },
@@ -229,7 +229,7 @@ const WAYPOINTS = [
     marker: "#wp-10",
     title:  "The Beaches",
     metres: 78,
-    north:  0,
+    north:  113,
     isMainMapFeatured: true,
     mapLink: "https://www.google.com/maps/@43.716547,-79.577751,17z",
     media:  [
@@ -1044,30 +1044,30 @@ window.TRAIL_PAGE = { SETTINGS: SETTINGS, WORDS: WORDS, WAYPOINTS: WAYPOINTS,
      there is one card on the site rather than two that drift apart.
      trail-engine.js is everything else a trail page does, and it asks for the
      card the moment it runs, so the card has to be loaded first. -->
-<script src="icons/dials.js?v=9.21"></script>   <!-- the dial drawings icon-life.js animates -->
-<script src="js/icon-life.js?v=9.21"></script>
-<script src="js/waypoint-card.js?v=9.21"></script>
+<script src="icons/dials.js?v=9.22"></script>   <!-- the dial drawings icon-life.js animates -->
+<script src="js/icon-life.js?v=9.22"></script>
+<script src="js/waypoint-card.js?v=9.22"></script>
 <!-- the line from a card to its place on the map. The main map draws the same
      one, from the same file, so the two cannot drift apart. -->
-<script src="js/leader-line.js?v=9.21"></script>
-<script src="js/trail-engine.js?v=9.21"></script>
+<script src="js/leader-line.js?v=9.22"></script>
+<script src="js/trail-engine.js?v=9.22"></script>
 <!-- Neither of these is needed to read a trail, and neither can break one:
      both wait for the engine to say it is ready and reach it only through
      window.TRAIL. Drop either <script> and the page loses that one feature
      and nothing else. -->
-<script src="js/tour-pace.js?v=9.21"></script>
-<script src="js/tour-edge.js?v=9.21"></script>
-<script src="js/remembers.js?v=9.21"></script>
-<script src="js/trail-graph.js?v=9.21"></script>
+<script src="js/tour-pace.js?v=9.22"></script>
+<script src="js/tour-edge.js?v=9.22"></script>
+<script src="js/remembers.js?v=9.22"></script>
+<script src="js/trail-graph.js?v=9.22"></script>
 <!-- THE PEOPLE ON THE TRAIL. players.js holds the drawings, inlined rather
      than fetched because fetch() does not work on file:// and this site is
      checked by double-clicking; player-rig.js is what makes a drawing move.
      Both are silent on their own — nothing happens until somebody asks for a
      player by name, and the rider on the compass is the only one who does yet.
      It asks TRAIL for the walk; nothing in the engine knows it exists. -->
-<script src="js/players.js?v=9.21"></script>
-<script src="js/player-rig.js?v=9.21"></script>
-<script src="js/cyclist.js?v=9.21"></script>
-<script src="js/autoplay.js?v=9.21"></script>
+<script src="js/players.js?v=9.22"></script>
+<script src="js/player-rig.js?v=9.22"></script>
+<script src="js/cyclist.js?v=9.22"></script>
+<script src="js/autoplay.js?v=9.22"></script>
 </body>
 </html>
