@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- Happy Trails v9.20 — built 2026-12-01 21:33 -->
+<!-- Happy Trails v9.21 — built 2026-12-05 20:36 -->
 <html lang="en">
 <!-- ═════════════════════════════════════════════════════════════════════════════
      The Beltline — a trail page
@@ -27,15 +27,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>The Beltline — Happy Trails</title>
 <meta name="description" content="A mixed-use trail following the path of the former Toronto Belt Line Railway, which operated for about seventy years. The eastern half, through Mt. Pleasant Cemetery and down Mud Creek to the Brickworks, is the best of it.">
-<link rel="stylesheet" href="happy-trails.css?v=9.20">
+<link rel="stylesheet" href="happy-trails.css?v=9.21">
 <!-- how this page looks when someone shares the link, and in a browser tab.
      The image is 1200x630, which is the shape every one of them crops to.
      The addresses have to be absolute: a relative og:image is ignored by most
      scrapers, so a preview that looks right locally comes out blank in Slack.
      They are all built from BASE in paths.py — change it there. -->
-<link rel="icon" href="favicon.svg?v=9.20" type="image/svg+xml">
-<link rel="alternate icon" href="favicon-32.png?v=9.20" sizes="32x32">
-<link rel="apple-touch-icon" href="favicon-180.png?v=9.20">
+<link rel="icon" href="favicon.svg?v=9.21" type="image/svg+xml">
+<link rel="alternate icon" href="favicon-32.png?v=9.21" sizes="32x32">
+<link rel="apple-touch-icon" href="favicon-180.png?v=9.21">
 <meta name="theme-color" content="#1d2124">
 <link rel="canonical" href="https://happytrailstoronto.com/beltline.html">
 <meta property="og:type" content="website">
@@ -52,7 +52,7 @@
 <meta name="twitter:image" content="https://happytrailstoronto.com/social/beltline.jpg">
 <!-- Counting visits. Inert until analytics.js names a provider —
      one file, one line, every page. -->
-<script src="js/analytics.js?v=9.20" defer></script>
+<script src="js/analytics.js?v=9.21" defer></script>
 </head>
 <body>
 
@@ -110,6 +110,7 @@ const WAYPOINTS = [
     marker: "#wp-landing",
     title:  "Bit of a rough start",
     metres: 97,
+    north:  0,
     mapLink: "https://www.google.com/maps/@43.6948874,-79.4652451,17z",
     media:  [
                { src: "vids/demo video (1).mp4", caption: "The western end, as it is" },
@@ -123,6 +124,7 @@ const WAYPOINTS = [
     marker: "#wp-shore",
     title:  "The Beltline begins",
     metres: 95,
+    north:  0,
     isMainMapFeatured: true,
     mapLink: "https://www.google.com/maps/@43.695260,-79.287943,17z",
     media:  [
@@ -137,6 +139,7 @@ const WAYPOINTS = [
     marker: "#wp-boathouse",
     title:  "Missing crosswalk",
     metres: 93,
+    north:  0,
     mapLink: "https://www.google.com/maps/@43.731675,-79.554614,17z",
     kind:   "wishful",  cost: "low",  priority: "high",
     media:  [
@@ -149,6 +152,7 @@ const WAYPOINTS = [
     marker: "#wp-tarn",
     title:  "Bridge over Dufferin St.",
     metres: 90,
+    north:  0,
     mapLink: "https://www.google.com/maps/@43.623286,-79.524788,17z",
     media:  [
                { src: "vids/demo video (1).mp4", caption: "Marlee Ave, from the air" },
@@ -162,6 +166,7 @@ const WAYPOINTS = [
     marker: "#wp-pass",
     title:  "Marlee Ave",
     metres: 88,
+    north:  0,
     mapLink: "https://www.google.com/maps/@43.656922,-79.388505,17z",
     media:  [
                { src: "watercolor/Beltline (65).jpg", caption: "Where the trail stops" },
@@ -175,6 +180,7 @@ const WAYPOINTS = [
     marker: "#wp-moraine",
     title:  "Allan Rd",
     metres: 86,
+    north:  0,
     mapLink: "https://www.google.com/maps/@43.778848,-79.305572,17z",
     media:  [
                { src: "vids/demo video (1).mp4", caption: "The gap, fifty years on" },
@@ -189,6 +195,7 @@ const WAYPOINTS = [
     marker: "#wp-bridge",
     title:  "Old Park crossing",
     metres: 84,
+    north:  0,
     mapLink: "https://www.google.com/maps/@43.614829,-79.524791,17z",
     kind:   "wishful",  cost: "medium",  priority: "medium",
     media:  [
@@ -200,6 +207,7 @@ const WAYPOINTS = [
     marker: "#wp-shoulder",
     title:  "Wait for a gap",
     metres: 80,
+    north:  0,
     mapLink: "https://www.google.com/maps/@43.772599,-79.628463,17z",
     media:  [
                { src: "vids/demo video (1).mp4", caption: "The island, as built" },
@@ -214,6 +222,7 @@ const WAYPOINTS = [
     marker: "#wp-traverse",
     title:  "Bridge over Yonge St.",
     metres: 72,
+    north:  0,
     mapLink: "https://www.google.com/maps/@43.593067,-79.270462,17z",
     media:  [
                { src: "vids/demo video (1).mp4", caption: "Over Yonge" },
@@ -227,6 +236,7 @@ const WAYPOINTS = [
     marker: "#wp-steps",
     title:  "Mt. Pleasant Cemetery",
     metres: 64,
+    north:  0,
     isMainMapFeatured: true,
     mapLink: "https://www.google.com/maps/@43.789482,-79.340413,17z",
     media:  [
@@ -241,6 +251,7 @@ const WAYPOINTS = [
     marker: "#wp-spur",
     title:  "Moore crossing",
     metres: 52,
+    north:  0,
     mapLink: "https://www.google.com/maps/@43.787313,-79.379398,17z",
     kind:   "wishful",  cost: "high",  priority: "low",
     media:  [
@@ -253,6 +264,7 @@ const WAYPOINTS = [
     marker: "#wp-overlook",
     title:  "Mud Creek",
     metres: 34,
+    north:  0,
     mapLink: "https://www.google.com/maps/@43.826524,-79.292479,17z",
     media:  [
                { src: "watercolor/Beltline (18).jpg", caption: "Dropping toward the Don" },
@@ -266,6 +278,7 @@ const WAYPOINTS = [
     marker: "#wp-hut",
     title:  "The Brickworks",
     metres: 22,
+    north:  0,
     isMainMapFeatured: true,
     mapLink: "https://www.google.com/maps/@43.679644,-79.235130,17z",
     media:  [
@@ -282,6 +295,7 @@ const WAYPOINTS = [
     marker: "#wp-test",
     title:  "Test stop, on the trail",
     metres: 94,
+    north:  0,
     mapLink: "https://www.google.com/maps/@43.671788,-79.153432,17z",
     media:  [
                { src: "vids/demo video (1).mp4", caption: "" },
@@ -294,6 +308,7 @@ const WAYPOINTS = [
     marker: "#wp-test1",
     title:  "Proposed crossing",
     metres: 89,
+    north:  0,
     mapLink: "https://www.google.com/maps/@43.696484,-79.325445,17z",
     kind:   "wishful",  cost: "low",  priority: "medium",
     media:  [
@@ -305,6 +320,7 @@ const WAYPOINTS = [
     marker: "#wp-dingles",
     title:  "The long bypass",
     metres: 86,
+    north:  0,
     mapLink: "https://www.google.com/maps/@43.698975,-79.306053,17z",
     kind:   "wishful",  cost: "high",  priority: "medium",
     media:  [
@@ -316,6 +332,7 @@ const WAYPOINTS = [
     marker: "#wp-test31",
     title:  "The spur, first idea",
     metres: 44,
+    north:  0,
     mapLink: "https://www.google.com/maps/@43.802985,-79.507645,17z",
     kind:   "wishful",  cost: "medium",  priority: "low",
     media:  [
@@ -327,6 +344,7 @@ const WAYPOINTS = [
     marker: "#wp-test3",
     title:  "The loop, north side",
     metres: 42,
+    north:  0,
     mapLink: "https://www.google.com/maps/@43.689643,-79.440973,17z",
     kind:   "wishful",  cost: "medium",  priority: "high",
     media:  [
@@ -338,6 +356,7 @@ const WAYPOINTS = [
     marker: "#wp-Nonsense",
     title:  "Nonsense corner",
     metres: 40,
+    north:  0,
     mapLink: "https://www.google.com/maps/@43.829838,-79.394868,17z",
     kind:   "wishful",  cost: "low",  priority: "low",
     media:  [
@@ -349,6 +368,7 @@ const WAYPOINTS = [
     marker: "#wp-test2",
     title:  "The loop, east side",
     metres: 38,
+    north:  0,
     mapLink: "https://www.google.com/maps/@43.846348,-79.503885,17z",
     kind:   "wishful",  cost: "high",  priority: "medium",
     media:  [
@@ -1071,30 +1091,30 @@ window.TRAIL_PAGE = { SETTINGS: SETTINGS, WORDS: WORDS, WAYPOINTS: WAYPOINTS,
      there is one card on the site rather than two that drift apart.
      trail-engine.js is everything else a trail page does, and it asks for the
      card the moment it runs, so the card has to be loaded first. -->
-<script src="icons/dials.js?v=9.20"></script>   <!-- the dial drawings icon-life.js animates -->
-<script src="js/icon-life.js?v=9.20"></script>
-<script src="js/waypoint-card.js?v=9.20"></script>
+<script src="icons/dials.js?v=9.21"></script>   <!-- the dial drawings icon-life.js animates -->
+<script src="js/icon-life.js?v=9.21"></script>
+<script src="js/waypoint-card.js?v=9.21"></script>
 <!-- the line from a card to its place on the map. The main map draws the same
      one, from the same file, so the two cannot drift apart. -->
-<script src="js/leader-line.js?v=9.20"></script>
-<script src="js/trail-engine.js?v=9.20"></script>
+<script src="js/leader-line.js?v=9.21"></script>
+<script src="js/trail-engine.js?v=9.21"></script>
 <!-- Neither of these is needed to read a trail, and neither can break one:
      both wait for the engine to say it is ready and reach it only through
      window.TRAIL. Drop either <script> and the page loses that one feature
      and nothing else. -->
-<script src="js/tour-pace.js?v=9.20"></script>
-<script src="js/tour-edge.js?v=9.20"></script>
-<script src="js/remembers.js?v=9.20"></script>
-<script src="js/trail-graph.js?v=9.20"></script>
+<script src="js/tour-pace.js?v=9.21"></script>
+<script src="js/tour-edge.js?v=9.21"></script>
+<script src="js/remembers.js?v=9.21"></script>
+<script src="js/trail-graph.js?v=9.21"></script>
 <!-- THE PEOPLE ON THE TRAIL. players.js holds the drawings, inlined rather
      than fetched because fetch() does not work on file:// and this site is
      checked by double-clicking; player-rig.js is what makes a drawing move.
      Both are silent on their own — nothing happens until somebody asks for a
      player by name, and the rider on the compass is the only one who does yet.
      It asks TRAIL for the walk; nothing in the engine knows it exists. -->
-<script src="js/players.js?v=9.20"></script>
-<script src="js/player-rig.js?v=9.20"></script>
-<script src="js/cyclist.js?v=9.20"></script>
-<script src="js/autoplay.js?v=9.20"></script>
+<script src="js/players.js?v=9.21"></script>
+<script src="js/player-rig.js?v=9.21"></script>
+<script src="js/cyclist.js?v=9.21"></script>
+<script src="js/autoplay.js?v=9.21"></script>
 </body>
 </html>

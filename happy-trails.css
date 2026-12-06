@@ -529,17 +529,17 @@ body.page-trail{
 #ht-compass span{ font:700 10px/1 var(--font-body); letter-spacing:.1em; color:var(--text); }
 #tm-compass, #ht-compass{ transition:transform 260ms var(--panel-ease); }
 #tm-compass:hover, #ht-compass:hover{ transform:scale(1.06); }
-#tm-compass svg, #ht-compass svg{ transform-origin:50% 58%; }
+#tm-compass svg, #ht-compass svg{ transform-origin:50% 58%; transform:rotate(var(--compass-turn, 0deg)); }
 #tm-compass:hover svg, #ht-compass:hover svg{
   animation:ht-compass var(--compass-spin, 900ms) cubic-bezier(.3,.7,.3,1) both;
 }
 @keyframes ht-compass{
-  0%   { transform:rotate(0deg); }
-  22%  { transform:rotate(-21deg); }
-  46%  { transform:rotate(13deg); }
-  66%  { transform:rotate(-7deg); }
-  84%  { transform:rotate(3deg); }
-  100% { transform:rotate(0deg); }
+  0%   { transform:rotate(var(--compass-turn, 0deg)); }
+  22%  { transform:rotate(calc(var(--compass-turn, 0deg) - 21deg)); }
+  46%  { transform:rotate(calc(var(--compass-turn, 0deg) + 13deg)); }
+  66%  { transform:rotate(calc(var(--compass-turn, 0deg) - 7deg)); }
+  84%  { transform:rotate(calc(var(--compass-turn, 0deg) + 3deg)); }
+  100% { transform:rotate(var(--compass-turn, 0deg)); }
 }
 @media (prefers-reduced-motion:reduce){
   #tm-compass:hover svg, #ht-compass:hover svg{ animation:none; }

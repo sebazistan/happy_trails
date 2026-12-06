@@ -212,6 +212,8 @@ const DEFAULTS = {
   frontTie: 0.02,
   arrivalPing: true,
   compassSway: 22,
+  compassTurns: true,
+  compassTurnEase: "smooth",
   lookAhead: true,
   lookAheadBy: 0.05,
   frameAcrossX: 0.34,
@@ -310,7 +312,7 @@ const DEFAULT_WORDS = {
   photoMissing:  "photo placeholder",
   videoMissing:  "video unavailable",
   north:         "N",
-  northLabel:    "North is up",
+  northLabel:    "The arrow points north",
   beforeLabel:     "Before",
   afterLabel:      "After",
   compareHandle:   "Drag to compare",
@@ -441,6 +443,7 @@ let path = [];
 let along = [];
 let routeLength = 0;
 let stops = [];
+let northMarks = [];
 let haveHeights = false;
 let totalClimb = 0, highest = 0;
 let downhillTrail = false;
@@ -897,6 +900,7 @@ function placeWaypoints() {
     const here = pointAt(distance);
     placed.push({
       title: w.title, text: w.text, metres: w.metres,
+      north: typeof w.north === "number" ? w.north : null,
       slug: w.slug || slugify(w.title),
       kind: w.kind || "real",
       cost: w.cost || "", priority: w.priority || "",
@@ -911,6 +915,28 @@ function placeWaypoints() {
   });
   placed.sort((a, b) => a.fraction - b.fraction);
   return placed;
+}
+function northMarksOf(placed) {
+  const marks = [];
+  placed.forEach(s => {
+    if (s.north === null) return;
+    const last = marks[marks.length - 1];
+    const turn = last ? last.turn + ((((s.north - last.turn) % 360) + 540) % 360 - 180) : s.north;
+    marks.push({ at: s.distance, turn: turn });
+  });
+  return marks;
+}
+function northAt(distance) {
+  const m = northMarks;
+  if (!m.length) return 0;
+  if (distance <= m[0].at) return m[0].turn;
+  for (let i = 1; i < m.length; i++) {
+    if (distance > m[i].at) continue;
+    if (m[i].at <= m[i - 1].at) return m[i].turn;
+    return mix(m[i - 1].turn, m[i].turn,
+               slide(m[i - 1].at, m[i].at, distance, SETTINGS.compassTurnEase));
+  }
+  return m[m.length - 1].turn;
 }
 function slugify(text) {
   return String(text || "").toLowerCase()
@@ -991,6 +1017,7 @@ function start() {
   if (!buildRoute()) return;
   buildBranches();
   stops = placeWaypoints();
+  northMarks = northMarksOf(stops);
   buildHeights();
   const perMetre = SETTINGS.trailLength
     ? (SETTINGS.trailLength * 1000) / routeLength
@@ -1359,7 +1386,7 @@ function start() {
   let cardsMoving = false;
   let frameX = 0.5, frameY = 0.5;
   let compassLean = 0;
-  const compassArrow = el("compass") && el("compass").querySelector("svg");
+  const compassBadge = el("compass");
   let scrubbing = false;
   let halfShownStop = -1, settleTimer = 0, settling = 0, lastTouchedAt = 0;
   const touched = () => {
@@ -1647,11 +1674,14 @@ function start() {
       if (lensAt === lensWant && (lensAt < 0.9995 || lastUntangledOut)) { lastUntangledOut = lensAt < 0.9995; untangleSoon(); }
     }
     el("trailWalked").style.strokeDashoffset = drawLength * (1 - p);
-    if (SETTINGS.compassSway && compassArrow) {
-      const leanTo = clamp((frameX - 0.5) * SETTINGS.compassSway, -3, 3);
-      compassLean += (leanTo - compassLean) *
-        Math.min(1, Math.max(1, sinceLastFrame) / 500);
-      compassArrow.style.transform = "rotate(" + compassLean.toFixed(2) + "deg)";
+    if (compassBadge) {
+      if (SETTINGS.compassSway) {
+        const leanTo = clamp((frameX - 0.5) * SETTINGS.compassSway, -3, 3);
+        compassLean += (leanTo - compassLean) *
+          Math.min(1, Math.max(1, sinceLastFrame) / 500);
+      }
+      const turn = SETTINGS.compassTurns ? northAt(p * routeLength) : 0;
+      compassBadge.style.setProperty("--compass-turn", (turn + compassLean).toFixed(2) + "deg");
     }
     walker.style.left = spot.x + "px";
     walker.style.top  = spot.y + "px";
