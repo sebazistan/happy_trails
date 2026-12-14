@@ -325,25 +325,23 @@ const DEFAULT_WORDS = {
   legendNote:   "",
   legend: [
     { swatch: "trails",             label: "Trail" },
-    { swatch: "bridge",             label: "Bridge" },
-    { swatch: "unpaved",            label: "Unpaved trail" },
-    { swatch: "under-construction", label: "Under construction" },
-    { swatch: "lanes",              label: "Bike lane" },
-    { swatch: "connections",        label: "Connection" },
-    { swatch: "road-connection",    label: "Road connection" },
-    { swatch: "dangerous",          label: "Dangerous connection" },
     { swatch: "crosswalk",          label: "Crosswalk / junction" },
     { swatch: "tunnel",             label: "Bridge / tunnel crossing" },
-    { swatch: "stairs",             label: "Stairs" },
     { swatch: "barrier",            label: "Barrier" },
+    { swatch: "unpaved",            label: "Unpaved trail" },
+    { swatch: "under-construction", label: "Under construction" },
     { swatch: "wishful",            label: "Wishful thinking" },
+    { swatch: "lanes",              label: "Bike lane" },
+    { swatch: "road-connection",    label: "Road connection" },
+    { swatch: "dangerous",          label: "Dangerous connection" },
+    { swatch: "stairs",             label: "Stairs" },
     { swatch: "roads",              label: "Road" },
     { swatch: "highway",            label: "Highway" },
     { swatch: "rail",               label: "Railway" },
     { swatch: "river",              label: "River" },
     { swatch: "golf",               label: "Golf course" },
     { swatch: "waypoint",           label: "Waypoint" },
-    { swatch: "waypoint-wishful",   label: "Wishful thinking" }
+    { swatch: "waypoint-wishful",   label: "Wishful waypoint" }
   ],
   layersName:   "Layers",
   layersTitle:  "Layers",
@@ -452,6 +450,7 @@ let wishfulOn   = true;
 let autoLoadOn  = true;
 let wishfulArt  = [];
 let crossingsWishful = [];
+let crossingChips = [];
 let stepperNeedsRefresh = null;
 let satelliteOn = false;
 let satelliteOk = true;
@@ -1101,6 +1100,7 @@ function start() {
     node.style.left = (box.x + box.width / 2) + "px";
     node.style.top  = (box.y + box.height / 2) + "px";
     chips.push(node);
+    crossingChips.push({ node, mapX: box.x + box.width / 2, mapY: box.y + box.height / 2 });
   });
   let openPanel = null;
   const anyWishful = stops.some(s => s.kind === "wishful");
@@ -1654,6 +1654,12 @@ function start() {
     world.style.transform =
       "translate(" + (stageW() / 2) + "px," + (stageH() / 2 - lift) + "px)" +
       " scale(" + zoom + ") translate(" + (-midX) + "px," + (-midY) + "px)";
+    for (let i = 0; i < crossingChips.length; i++) {
+      const c = crossingChips[i];
+      const sx = (1 - lensAt) * stageW() / 2 + lensAt * (stageW() / 2 + (c.mapX - midX) * zoom);
+      const sy = (1 - lensAt) * stageH() / 2 + lensAt * (stageH() / 2 - lift + (c.mapY - midY) * zoom);
+      takesInput(c.node, sx > 0 && sy > 0 && sx < stageW() && sy < stageH());
+    }
     const seen = zoom * lensAt;
     const follow = isPhone() ? SETTINGS.furnitureFollowsZoomOutOnPhone
                              : SETTINGS.furnitureFollowsZoomOut;

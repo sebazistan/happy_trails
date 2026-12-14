@@ -1,9 +1,9 @@
 <!doctype html>
-<!-- Happy Trails v9.22 — built 2026-12-06 17:24 -->
+<!-- Happy Trails v9.23 — built 2026-12-14 11:17 -->
 <html lang="en">
 <!-- ═══════════════════════════════════════════════════════════════════════════
      HAPPY TRAILS — interactive map
-     version 5.7
+     version 5.8
 
      A pan-and-zoom map built from one Illustrator file, where every layer can
      be switched on and off independently. This file is carried through the
@@ -51,16 +51,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="A hand-drawn map of every multi-use trail in the Greater Toronto Area, the routes that connect them, and the gaps that still need closing.">
 <title>Happy Trails</title>
-<link rel="stylesheet" href="happy-trails.css?v=9.22">
-<link rel="stylesheet" href="happy-trails.css?v=9.22">
+<link rel="stylesheet" href="happy-trails.css?v=9.23">
+<link rel="stylesheet" href="happy-trails.css?v=9.23">
 <!-- how this page looks when someone shares the link, and in a browser tab.
      The image is 1200x630, which is the shape every one of them crops to.
      The addresses have to be absolute: a relative og:image is ignored by most
      scrapers, so a preview that looks right locally comes out blank in Slack.
      They are all built from BASE in paths.py — change it there. -->
-<link rel="icon" href="favicon.svg?v=9.22" type="image/svg+xml">
-<link rel="alternate icon" href="favicon-32.png?v=9.22" sizes="32x32">
-<link rel="apple-touch-icon" href="favicon-180.png?v=9.22">
+<link rel="icon" href="favicon.svg?v=9.23" type="image/svg+xml">
+<link rel="alternate icon" href="favicon-32.png?v=9.23" sizes="32x32">
+<link rel="apple-touch-icon" href="favicon-180.png?v=9.23">
 <meta name="theme-color" content="#1d2124">
 <link rel="canonical" href="https://happytrailstoronto.com/index.html">
 <meta property="og:type" content="website">
@@ -77,7 +77,7 @@
 <meta name="twitter:image" content="https://happytrailstoronto.com/social/site.png">
 <!-- Counting visits. Inert until analytics.js names a provider —
      one file, one line, every page. -->
-<script src="js/analytics.js?v=9.22" defer></script>
+<script src="js/analytics.js?v=9.23" defer></script>
 <!-- THE WAYPOINT CARD, the same file the trail pages load. This page opens a
      few waypoints of its own (see FEATURED below) and they are the same card,
      from the same file, so the two cannot drift apart. Without it the map works
@@ -91,16 +91,16 @@
      DOMContentLoaded (see begin() at the foot of the engine), so nothing
      it uses is missing when it looks. Nothing in the engine below may call
      one of these while the page is still being read. -->
-<script src="icons/dials.js?v=9.22" defer></script>   <!-- the dial drawings icon-life.js animates -->
-<script src="js/icon-life.js?v=9.22" defer></script>
-<script src="js/first-hello.js?v=9.22" defer></script>
-<script src="js/sparkle.js?v=9.22" defer></script>
-<script src="js/tour-pace.js?v=9.22" defer></script>
-<script src="js/tour-edge.js?v=9.22" defer></script>
-<script src="js/waypoint-card.js?v=9.22" defer></script>
+<script src="icons/dials.js?v=9.23" defer></script>   <!-- the dial drawings icon-life.js animates -->
+<script src="js/icon-life.js?v=9.23" defer></script>
+<script src="js/first-hello.js?v=9.23" defer></script>
+<script src="js/sparkle.js?v=9.23" defer></script>
+<script src="js/tour-pace.js?v=9.23" defer></script>
+<script src="js/tour-edge.js?v=9.23" defer></script>
+<script src="js/waypoint-card.js?v=9.23" defer></script>
 <!-- the curve from a featured icon to the card it opened. The trail pages
      draw the same one from the same file; see leader-line.js. -->
-<script src="js/leader-line.js?v=9.22" defer></script>
+<script src="js/leader-line.js?v=9.23" defer></script>
 </head>
 <body class="page-map">
 
@@ -709,18 +709,16 @@ const WORDS = {
      (or to your folder). To reorder the legend, move the lines. */
   legend: [
     { swatch: "trails",            label: "Trail" },
-    { swatch: "bridge",            label: "Bridge" },
-    { swatch: "unpaved",           label: "Unpaved trail" },
-    { swatch: "under-construction", label: "Under construction" },
-    { swatch: "lanes",             label: "Bike lane" },
-    { swatch: "connections",       label: "Connection" },
-    { swatch: "road-connection",   label: "Road connection" },
-    { swatch: "dangerous",         label: "Dangerous connection" },
     { swatch: "crosswalk",         label: "Crosswalk / junction" },
     { swatch: "tunnel",            label: "Bridge / tunnel crossing" },
-    { swatch: "stairs",            label: "Stairs" },
     { swatch: "barrier",           label: "Barrier" },
+    { swatch: "unpaved",           label: "Unpaved trail" },
+    { swatch: "under-construction", label: "Under construction" },
     { swatch: "wishful",           label: "Wishful thinking" },
+    { swatch: "lanes",             label: "Bike lane" },
+    { swatch: "road-connection",   label: "Road connection" },
+    { swatch: "dangerous",         label: "Dangerous connection" },
+    { swatch: "stairs",            label: "Stairs" },
     { swatch: "roads",             label: "Road" },
     { swatch: "highway",           label: "Highway" },
     { swatch: "rail",              label: "Railway" },
@@ -1590,7 +1588,7 @@ const FEATURED = [
     wishful: false,
     marker: "#wp-shore",
     title:  "The Beltline begins",
-    metres: 95,
+    metres: 167,
     isMainMapFeatured: true,
     mapLink: "https://www.google.com/maps/@43.695260,-79.287943,17z",
     media:  [
@@ -1611,7 +1609,7 @@ const FEATURED = [
     wishful: false,
     marker: "#wp-steps",
     title:  "Mt. Pleasant Cemetery",
-    metres: 64,
+    metres: 144,
     isMainMapFeatured: true,
     mapLink: "https://www.google.com/maps/@43.789482,-79.340413,17z",
     media:  [
@@ -1632,7 +1630,7 @@ const FEATURED = [
     wishful: false,
     marker: "#wp-hut",
     title:  "The Brickworks",
-    metres: 22,
+    metres: 84,
     isMainMapFeatured: true,
     mapLink: "https://www.google.com/maps/@43.679644,-79.235130,17z",
     media:  [
@@ -1655,7 +1653,7 @@ const FEATURED = [
     wishful: false,
     marker: "#wp-3",
     title:  "Centennial Park",
-    metres: 118,
+    metres: 127,
     isMainMapFeatured: true,
     mapLink: "https://www.google.com/maps/@43.592545,-79.215680,17z",
     media:  [
@@ -1675,7 +1673,7 @@ const FEATURED = [
     wishful: false,
     marker: "#wp-9",
     title:  "Marie Curtis Park",
-    metres: 76,
+    metres: 80,
     isMainMapFeatured: true,
     mapLink: "https://www.google.com/maps/@43.602044,-79.457383,17z",
     media:  [
@@ -1694,7 +1692,7 @@ const FEATURED = [
     wishful: false,
     marker: "#wp-5",
     title:  "Claireville",
-    metres: 128,
+    metres: 150,
     isMainMapFeatured: true,
     mapLink: "https://www.google.com/maps/@43.664724,-79.194807,17z",
     media:  [
@@ -1712,7 +1710,7 @@ const FEATURED = [
     wishful: false,
     marker: "#wp-8",
     title:  "Humber junction",
-    metres: 104,
+    metres: 131,
     isMainMapFeatured: true,
     mapLink: "https://www.google.com/maps/@43.645480,-79.269778,17z",
     media:  [
@@ -1731,7 +1729,7 @@ const FEATURED = [
     wishful: false,
     marker: "#wp-4",
     title:  "Weston",
-    metres: 121,
+    metres: 119,
     isMainMapFeatured: true,
     mapLink: "https://www.google.com/maps/@43.725341,-79.518470,17z",
     media:  [
@@ -1751,7 +1749,7 @@ const FEATURED = [
     wishful: false,
     marker: "#wp-8",
     title:  "Old Mill",
-    metres: 92,
+    metres: 84,
     isMainMapFeatured: true,
     mapLink: "https://www.google.com/maps/@43.784447,-79.122801,17z",
     media:  [
@@ -1770,7 +1768,7 @@ const FEATURED = [
     wishful: false,
     marker: "#wp-9",
     title:  "Humber Bay Arch",
-    metres: 76,
+    metres: 80,
     isMainMapFeatured: true,
     mapLink: "https://www.google.com/maps/@43.731614,-79.423299,17z",
     media:  [
@@ -1789,7 +1787,7 @@ const FEATURED = [
     wishful: false,
     marker: "#wp-3",
     title:  "Keele",
-    metres: 176,
+    metres: 200,
     isMainMapFeatured: true,
     mapLink: "https://www.google.com/maps/@43.812683,-79.544480,17z",
     media:  [
@@ -1809,7 +1807,7 @@ const FEATURED = [
     wishful: false,
     marker: "#wp-8",
     title:  "Yonge",
-    metres: 186,
+    metres: 190,
     isMainMapFeatured: true,
     mapLink: "https://www.google.com/maps/@43.649974,-79.216126,17z",
     media:  [
@@ -1828,7 +1826,7 @@ const FEATURED = [
     wishful: false,
     marker: "#wp-2",
     title:  "Sunnyside",
-    metres: 76,
+    metres: 77,
     isMainMapFeatured: true,
     mapLink: "https://www.google.com/maps/@43.818048,-79.373461,17z",
     media:  [
@@ -1848,7 +1846,7 @@ const FEATURED = [
     wishful: false,
     marker: "#wp-5",
     title:  "Sugar Beach",
-    metres: 76,
+    metres: 75,
     isMainMapFeatured: true,
     mapLink: "https://www.google.com/maps/@43.700305,-79.589144,17z",
     media:  [
@@ -1868,7 +1866,7 @@ const FEATURED = [
     wishful: false,
     marker: "#wp-10",
     title:  "The Beaches",
-    metres: 78,
+    metres: 77,
     isMainMapFeatured: true,
     mapLink: "https://www.google.com/maps/@43.716547,-79.577751,17z",
     media:  [
@@ -1887,7 +1885,7 @@ const FEATURED = [
     wishful: false,
     marker: "#wp-3",
     title:  "Brick Works",
-    metres: 104,
+    metres: 83,
     isMainMapFeatured: true,
     mapLink: "https://www.google.com/maps/@43.631221,-79.263703,17z",
     media:  [
@@ -1907,7 +1905,7 @@ const FEATURED = [
     wishful: false,
     marker: "#wp-6",
     title:  "Riverdale",
-    metres: 88,
+    metres: 78,
     isMainMapFeatured: true,
     mapLink: "https://www.google.com/maps/@43.790535,-79.448551,17z",
     media:  [
@@ -1927,7 +1925,7 @@ const FEATURED = [
     wishful: false,
     marker: "#wp-2",
     title:  "German Mills",
-    metres: 171,
+    metres: 142,
     isMainMapFeatured: true,
     mapLink: "https://www.google.com/maps/@43.679463,-79.420226,17z",
     media:  [
@@ -1947,7 +1945,7 @@ const FEATURED = [
     wishful: false,
     marker: "#wp-7",
     title:  "Duncan Woods",
-    metres: 148,
+    metres: 123,
     isMainMapFeatured: true,
     mapLink: "https://www.google.com/maps/@43.585853,-79.212724,17z",
     media:  [
@@ -1966,7 +1964,7 @@ const FEATURED = [
     wishful: false,
     marker: "#wp-5",
     title:  "York Mills",
-    metres: 120,
+    metres: 140,
     isMainMapFeatured: true,
     mapLink: "https://www.google.com/maps/@43.674278,-79.243557,17z",
     media:  [
@@ -1988,7 +1986,7 @@ const FEATURED = [
     wishful: false,
     marker: "#wp-6",
     title:  "Wilket Creek",
-    metres: 110,
+    metres: 137,
     isMainMapFeatured: true,
     mapLink: "https://www.google.com/maps/@43.663763,-79.445824,17z",
     media:  [
@@ -2008,7 +2006,7 @@ const FEATURED = [
     wishful: false,
     marker: "#wp-10",
     title:  "The Forks",
-    metres: 85,
+    metres: 97,
     isMainMapFeatured: true,
     mapLink: "https://www.google.com/maps/@43.634694,-79.138139,17z",
     media:  [
@@ -2029,7 +2027,7 @@ const FEATURED = [
     wishful: false,
     marker: "#wp-2",
     title:  "Edwards Gardens",
-    metres: 121,
+    metres: 120,
     isMainMapFeatured: true,
     mapLink: "https://www.google.com/maps/@43.726160,-79.603244,17z",
     media:  [
@@ -2049,7 +2047,7 @@ const FEATURED = [
     wishful: false,
     marker: "#wp-4",
     title:  "Sunnybrook",
-    metres: 130,
+    metres: 132,
     isMainMapFeatured: true,
     mapLink: "https://www.google.com/maps/@43.643048,-79.548422,17z",
     media:  [
@@ -2067,7 +2065,7 @@ const FEATURED = [
     wishful: false,
     marker: "#wp-3",
     title:  "Victoria Park",
-    metres: 112,
+    metres: 99,
     isMainMapFeatured: true,
     mapLink: "https://www.google.com/maps/@43.721786,-79.389430,17z",
     media:  [
@@ -2087,7 +2085,7 @@ const FEATURED = [
     wishful: false,
     marker: "#wp-5",
     title:  "Warden Woods",
-    metres: 121,
+    metres: 115,
     isMainMapFeatured: true,
     mapLink: "https://www.google.com/maps/@43.794300,-79.367480,17z",
     media:  [
@@ -2105,7 +2103,7 @@ const FEATURED = [
     wishful: false,
     marker: "#wp-4",
     title:  "Warden",
-    metres: 133,
+    metres: 154,
     isMainMapFeatured: true,
     mapLink: "https://www.google.com/maps/@43.749304,-79.144285,17z",
     media:  [
@@ -2123,7 +2121,7 @@ const FEATURED = [
     wishful: false,
     marker: "#wp-8",
     title:  "Markham Road",
-    metres: 149,
+    metres: 137,
     isMainMapFeatured: true,
     mapLink: "https://www.google.com/maps/@43.784528,-79.538816,17z",
     media:  [
@@ -2142,7 +2140,7 @@ const FEATURED = [
     wishful: false,
     marker: "#wp-3",
     title:  "Colonel Danforth",
-    metres: 118,
+    metres: 94,
     isMainMapFeatured: true,
     mapLink: "https://www.google.com/maps/@43.803884,-79.427541,17z",
     media:  [
@@ -2162,7 +2160,7 @@ const FEATURED = [
     wishful: false,
     marker: "#wp-8",
     title:  "Port Union",
-    metres: 76,
+    metres: 75,
     isMainMapFeatured: true,
     mapLink: "https://www.google.com/maps/@43.633266,-79.172511,17z",
     media:  [
@@ -7240,6 +7238,6 @@ else begin();
 <use xlink:href="#legend--source-98" transform="matrix(1, 0, 0, 1, 5661, 1790)"/></g></svg>
 </template>
 
-<script src="js/map-tour.js?v=9.22"></script>
+<script src="js/map-tour.js?v=9.23"></script>
 </body>
 </html>
