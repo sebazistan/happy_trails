@@ -65,6 +65,7 @@ const DEFAULTS = {
   flattenOnPhone: true,
   flattenWidth: 3600,
   flattenMostPixels: 16000000,
+  flattenLeastSharp: 1,
   flattenAfterMs: 400,
   trailWidth: 9,
   trailOutlineExtra: 5,
@@ -1239,6 +1240,7 @@ function start() {
     if (!SETTINGS.flattenOnPhone || !isPhone() || !mapSvg || flatPicture || flattening) return;
     const wouldBe = SETTINGS.flattenWidth * SETTINGS.flattenWidth * mapH / mapW;
     if (wouldBe > SETTINGS.flattenMostPixels) return;
+    if (SETTINGS.flattenWidth / mapW < SETTINGS.flattenLeastSharp) return;
     flattening = true;
     const keepOut = [];
     const switched = switchedArt();
