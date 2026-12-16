@@ -734,9 +734,7 @@
 <circle id="wp-9" cx="5042.5" cy="2270.4" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
 </g>
 <g id="crossings">
-<line x1="2797.9" y1="4484.0" x2="2701.9" y2="4484.0" stroke="#3b6ea8" stroke-width="4" opacity=".45"/>
-<circle id="link-1" cx="2701.9" cy="4484.0" r="8" fill="#fff" stroke="#3b6ea8" stroke-width="5"/>
 <line x1="5056.3" y1="2256.6" x2="4960.3" y2="2256.6" stroke="#3b6ea8" stroke-width="4" opacity=".45"/>
-<circle id="link-2" cx="4960.3" cy="2256.6" r="8" fill="#fff" stroke="#3b6ea8" stroke-width="5"/>
+<circle id="link-1" cx="4960.3" cy="2256.6" r="8" fill="#fff" stroke="#3b6ea8" stroke-width="5"/>
 </g>
 </svg>

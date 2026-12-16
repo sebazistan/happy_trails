@@ -493,7 +493,5 @@
 <g id="crossings">
 <line x1="420.0" y1="1188.3" x2="324.0" y2="1188.3" stroke="#3b6ea8" stroke-width="4" opacity=".45"/>
 <circle id="link-1" cx="324.0" cy="1188.3" r="8" fill="#fff" stroke="#3b6ea8" stroke-width="5"/>
-<line x1="2529.5" y1="1566.4" x2="2433.5" y2="1566.4" stroke="#3b6ea8" stroke-width="4" opacity=".45"/>
-<circle id="link-2" cx="2433.5" cy="1566.4" r="8" fill="#fff" stroke="#3b6ea8" stroke-width="5"/>
 </g>
 </svg>

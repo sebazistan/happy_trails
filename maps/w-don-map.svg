@@ -596,11 +596,9 @@
 <circle id="wp-5" cx="6011.2" cy="4253.4" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
 </g>
 <g id="crossings">
-<line x1="1996.8" y1="1850.9" x2="1900.8" y2="1850.9" stroke="#3b6ea8" stroke-width="4" opacity=".45"/>
-<circle id="link-1" cx="1900.8" cy="1850.9" r="8" fill="#fff" stroke="#3b6ea8" stroke-width="5"/>
 <line x1="5411.6" y1="3506.6" x2="5315.6" y2="3506.6" stroke="#3b6ea8" stroke-width="4" opacity=".45"/>
-<circle id="link-2" cx="5315.6" cy="3506.6" r="8" fill="#fff" stroke="#3b6ea8" stroke-width="5"/>
-<line x1="4775.3" y1="3629.1" x2="4679.3" y2="3629.1" stroke="#8c3aba" stroke-width="4" opacity=".45"/>
-<circle id="link-3" cx="4679.3" cy="3629.1" r="8" fill="#fff" stroke="#8c3aba" stroke-width="5"/>
+<circle id="link-1" cx="5315.6" cy="3506.6" r="8" fill="#fff" stroke="#3b6ea8" stroke-width="5"/>
+<line x1="4531.4" y1="3127.0" x2="4435.4" y2="3127.0" stroke="#8c3aba" stroke-width="4" opacity=".45"/>
+<circle id="link-2" cx="4435.4" cy="3127.0" r="8" fill="#fff" stroke="#8c3aba" stroke-width="5"/>
 </g>
 </svg>

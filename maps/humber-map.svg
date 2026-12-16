@@ -688,9 +688,7 @@
 <g id="crossings">
 <line x1="1577.5" y1="1214.8" x2="1481.5" y2="1214.8" stroke="#3b6ea8" stroke-width="4" opacity=".45"/>
 <circle id="link-1" cx="1481.5" cy="1214.8" r="8" fill="#fff" stroke="#3b6ea8" stroke-width="5"/>
-<line x1="3389.6" y1="3756.4" x2="3293.6" y2="3756.4" stroke="#3b6ea8" stroke-width="4" opacity=".45"/>
-<circle id="link-2" cx="3293.6" cy="3756.4" r="8" fill="#fff" stroke="#3b6ea8" stroke-width="5"/>
 <line x1="4949.4" y1="7736.2" x2="4853.4" y2="7736.2" stroke="#3b6ea8" stroke-width="4" opacity=".45"/>
-<circle id="link-3" cx="4853.4" cy="7736.2" r="8" fill="#fff" stroke="#3b6ea8" stroke-width="5"/>
+<circle id="link-2" cx="4853.4" cy="7736.2" r="8" fill="#fff" stroke="#3b6ea8" stroke-width="5"/>
 </g>
 </svg>

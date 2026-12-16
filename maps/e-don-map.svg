@@ -599,13 +599,11 @@
 <g id="crossings">
 <line x1="666.7" y1="420.0" x2="570.7" y2="420.0" stroke="#3b6ea8" stroke-width="4" opacity=".45"/>
 <circle id="link-1" cx="570.7" cy="420.0" r="8" fill="#fff" stroke="#3b6ea8" stroke-width="5"/>
-<line x1="420.0" y1="2141.3" x2="324.0" y2="2141.3" stroke="#3b6ea8" stroke-width="4" opacity=".45"/>
-<circle id="link-2" cx="324.0" cy="2141.3" r="8" fill="#fff" stroke="#3b6ea8" stroke-width="5"/>
 <line x1="638.8" y1="3366.7" x2="542.8" y2="3366.7" stroke="#3b6ea8" stroke-width="4" opacity=".45"/>
-<circle id="link-3" cx="542.8" cy="3366.7" r="8" fill="#fff" stroke="#3b6ea8" stroke-width="5"/>
+<circle id="link-2" cx="542.8" cy="3366.7" r="8" fill="#fff" stroke="#3b6ea8" stroke-width="5"/>
+<line x1="1464.5" y1="4286.9" x2="1368.5" y2="4286.9" stroke="#3b6ea8" stroke-width="4" opacity=".45"/>
+<circle id="link-3" cx="1368.5" cy="4286.9" r="8" fill="#fff" stroke="#3b6ea8" stroke-width="5"/>
 <line x1="1464.5" y1="4286.9" x2="1368.5" y2="4286.9" stroke="#3b6ea8" stroke-width="4" opacity=".45"/>
 <circle id="link-4" cx="1368.5" cy="4286.9" r="8" fill="#fff" stroke="#3b6ea8" stroke-width="5"/>
-<line x1="1464.5" y1="4286.9" x2="1368.5" y2="4286.9" stroke="#3b6ea8" stroke-width="4" opacity=".45"/>
-<circle id="link-5" cx="1368.5" cy="4286.9" r="8" fill="#fff" stroke="#3b6ea8" stroke-width="5"/>
 </g>
 </svg>

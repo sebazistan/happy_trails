@@ -496,9 +496,5 @@
 <circle id="wp-4" cx="3382.6" cy="2671.9" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
 </g>
 <g id="crossings">
-<line x1="1573.9" y1="1444.7" x2="1477.9" y2="1444.7" stroke="#3b6ea8" stroke-width="4" opacity=".45"/>
-<circle id="link-1" cx="1477.9" cy="1444.7" r="8" fill="#fff" stroke="#3b6ea8" stroke-width="5"/>
-<line x1="2579.7" y1="2450.5" x2="2483.7" y2="2450.5" stroke="#3b6ea8" stroke-width="4" opacity=".45"/>
-<circle id="link-2" cx="2483.7" cy="2450.5" r="8" fill="#fff" stroke="#3b6ea8" stroke-width="5"/>
 </g>
 </svg>

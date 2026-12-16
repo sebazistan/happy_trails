@@ -638,9 +638,7 @@
 <circle id="link-1" cx="327.4" cy="2754.5" r="8" fill="#fff" stroke="#3b6ea8" stroke-width="5"/>
 <line x1="5887.4" y1="1662.2" x2="5791.4" y2="1662.2" stroke="#3b6ea8" stroke-width="4" opacity=".45"/>
 <circle id="link-2" cx="5791.4" cy="1662.2" r="8" fill="#fff" stroke="#3b6ea8" stroke-width="5"/>
-<line x1="5388.9" y1="1846.5" x2="5292.9" y2="1846.5" stroke="#3b6ea8" stroke-width="4" opacity=".45"/>
-<circle id="link-3" cx="5292.9" cy="1846.5" r="8" fill="#fff" stroke="#3b6ea8" stroke-width="5"/>
-<line x1="6893.1" y1="1090.4" x2="6797.1" y2="1090.4" stroke="#8c3aba" stroke-width="4" opacity=".45"/>
-<circle id="link-4" cx="6797.1" cy="1090.4" r="8" fill="#fff" stroke="#8c3aba" stroke-width="5"/>
+<line x1="6425.5" y1="1124.1" x2="6329.5" y2="1124.1" stroke="#8c3aba" stroke-width="4" opacity=".45"/>
+<circle id="link-3" cx="6329.5" cy="1124.1" r="8" fill="#fff" stroke="#8c3aba" stroke-width="5"/>
 </g>
 </svg>

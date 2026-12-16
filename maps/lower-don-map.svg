@@ -506,11 +506,9 @@
 <circle id="wp-9" cx="1117.6" cy="3126.0" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
 </g>
 <g id="crossings">
-<line x1="1023.1" y1="1141.9" x2="927.1" y2="1141.9" stroke="#3b6ea8" stroke-width="4" opacity=".45"/>
-<circle id="link-1" cx="927.1" cy="1141.9" r="8" fill="#fff" stroke="#3b6ea8" stroke-width="5"/>
 <line x1="497.4" y1="1680.1" x2="401.4" y2="1680.1" stroke="#3b6ea8" stroke-width="4" opacity=".45"/>
-<circle id="link-2" cx="401.4" cy="1680.1" r="8" fill="#fff" stroke="#3b6ea8" stroke-width="5"/>
+<circle id="link-1" cx="401.4" cy="1680.1" r="8" fill="#fff" stroke="#3b6ea8" stroke-width="5"/>
 <line x1="1117.6" y1="3233.2" x2="1021.6" y2="3233.2" stroke="#3b6ea8" stroke-width="4" opacity=".45"/>
-<circle id="link-3" cx="1021.6" cy="3233.2" r="8" fill="#fff" stroke="#3b6ea8" stroke-width="5"/>
+<circle id="link-2" cx="1021.6" cy="3233.2" r="8" fill="#fff" stroke="#3b6ea8" stroke-width="5"/>
 </g>
 </svg>
