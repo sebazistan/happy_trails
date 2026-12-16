@@ -391,9 +391,9 @@
 <circle id="h-109.8-36" cx="1031.5" cy="1345.2" r="4" fill="#6f6a5e" opacity=".5"/>
 </g>
 <g id="waypoints">
-<circle id="wp-1" cx="420.0" cy="576.0" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
-<circle id="wp-2" cx="570.6" cy="828.8" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
-<circle id="wp-3" cx="791.3" cy="1049.5" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
+<circle id="wp-1" cx="420.0" cy="475.1" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
+<circle id="wp-2" cx="741.6" cy="999.8" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
+<circle id="wp-3" cx="1031.5" cy="1321.7" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
 <circle id="wp-4" cx="1031.5" cy="1189.1" r="9" fill="#fff" stroke="#e84fff" stroke-width="5"/>
 </g>
 <g id="crossings">

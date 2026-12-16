@@ -1,9 +1,9 @@
 <!doctype html>
-<!-- Happy Trails v9.25 — built 2026-12-14 20:08 -->
+<!-- Happy Trails v9.26 — built 2026-12-16 13:16 -->
 <html lang="en">
 <!-- ═════════════════════════════════════════════════════════════════════════════
      Taylor Creek — a trail page
-     version 3.2   (PLACEHOLDER)
+     version 3.3   (PLACEHOLDER)
 
      Everything here is temporary except its shape. The map is
      drawn, not surveyed; the stops sit at plausible places along
@@ -28,15 +28,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Taylor Creek — Happy Trails</title>
 <meta name="description" content="East out of the Don along Taylor-Massey Creek, through a ravine most of the city has never heard of, to Warden Woods and Dentonia Park.">
-<link rel="stylesheet" href="happy-trails.css?v=9.25">
+<link rel="stylesheet" href="happy-trails.css?v=9.26">
 <!-- how this page looks when someone shares the link, and in a browser tab.
      The image is 1200x630, which is the shape every one of them crops to.
      The addresses have to be absolute: a relative og:image is ignored by most
      scrapers, so a preview that looks right locally comes out blank in Slack.
      They are all built from BASE in paths.py — change it there. -->
-<link rel="icon" href="favicon.svg?v=9.25" type="image/svg+xml">
-<link rel="alternate icon" href="favicon-32.png?v=9.25" sizes="32x32">
-<link rel="apple-touch-icon" href="favicon-180.png?v=9.25">
+<link rel="icon" href="favicon.svg?v=9.26" type="image/svg+xml">
+<link rel="alternate icon" href="favicon-32.png?v=9.26" sizes="32x32">
+<link rel="apple-touch-icon" href="favicon-180.png?v=9.26">
 <meta name="theme-color" content="#1d2124">
 <link rel="canonical" href="https://happytrailstoronto.com/taylor-creek.html">
 <meta property="og:type" content="website">
@@ -53,7 +53,7 @@
 <meta name="twitter:image" content="https://happytrailstoronto.com/social/taylor-creek.jpg">
 <!-- Counting visits. Inert until analytics.js names a provider —
      one file, one line, every page. -->
-<script src="js/analytics.js?v=9.25" defer></script>
+<script src="js/analytics.js?v=9.26" defer></script>
 </head>
 <body>
 
@@ -66,7 +66,7 @@
    Only what differs from the defaults in trail-engine.js.                  */
 
 const SETTINGS = {
-  version:        "3.2",
+  version:        "3.3",
   trailLength:    7.8,
   mediaFolder:    "waypoint media/taylor creek/",
   mapFile:        "maps/taylor-creek-map.svg",
@@ -107,9 +107,9 @@ const WAYPOINTS = [
   {
     marker: "#wp-1",
     title:  "The Forks",
-    metres: 90,
+    metres: 89,
     north:  0,
-    mapLink: "https://www.google.com/maps/@43.795922,-79.217392,17z",
+    mapLink: "https://www.google.com/maps/@43.703789,-79.333478,17z",
     media:  [
                { src: "watercolor/taylor (17).jpg", caption: "" },
                { src: "watercolor/taylor (6).jpg", caption: "" },
@@ -120,9 +120,9 @@ const WAYPOINTS = [
   {
     marker: "#wp-2",
     title:  "Dawes Road",
-    metres: 100,
+    metres: 106,
     north:  0,
-    mapLink: "https://www.google.com/maps/@43.823089,-79.195511,17z",
+    mapLink: "https://www.google.com/maps/@43.697490,-79.297005,17z",
     media:  [
                { src: "watercolor/taylor (15).jpg", caption: "" },
                { src: "watercolor/taylor (11).jpg", caption: "" },
@@ -133,10 +133,10 @@ const WAYPOINTS = [
   {
     marker: "#wp-3",
     title:  "Victoria Park",
-    metres: 99,
+    metres: 113,
     north:  0,
     isMainMapFeatured: true,
-    mapLink: "https://www.google.com/maps/@43.721786,-79.389430,17z",
+    mapLink: "https://www.google.com/maps/@43.697955,-79.291163,17z",
     media:  [
                { src: "watercolor/taylor (14).jpg", caption: "" },
                { src: "watercolor/taylor (9).jpg", caption: "" },
@@ -149,7 +149,7 @@ const WAYPOINTS = [
     title:  "Dawes Road gap",
     metres: 106,
     north:  0,
-    mapLink: "https://www.google.com/maps/@43.655173,-79.424843,17z",
+    mapLink: "https://www.google.com/maps/@43.697490,-79.297005,17z",
     kind:   "wishful",  cost: "medium",  priority: "medium",
     media:  [
                { src: "watercolor/taylor (19).jpg", caption: "" },
@@ -161,10 +161,10 @@ const WAYPOINTS = [
   {
     marker: "#wp-5",
     title:  "Warden Woods",
-    metres: 115,
+    metres: 122,
     north:  0,
     isMainMapFeatured: true,
-    mapLink: "https://www.google.com/maps/@43.794300,-79.367480,17z",
+    mapLink: "https://www.google.com/maps/@43.705276,-79.281971,17z",
     media:  [
                { src: "watercolor/taylor (5).jpg", caption: "" } ],
     text:   [
@@ -173,9 +173,9 @@ const WAYPOINTS = [
   {
     marker: "#wp-6",
     title:  "Victoria Park link",
-    metres: 126,
+    metres: 124,
     north:  0,
-    mapLink: "https://www.google.com/maps/@43.702392,-79.348679,17z",
+    mapLink: "https://www.google.com/maps/@43.695345,-79.287895,17z",
     kind:   "wishful",  cost: "high",  priority: "high",
     media:  [
                { src: "watercolor/taylor (7).jpg", caption: "" },
@@ -187,9 +187,9 @@ const WAYPOINTS = [
   {
     marker: "#wp-7",
     title:  "Dentonia gap",
-    metres: 120,
+    metres: 110,
     north:  0,
-    mapLink: "https://www.google.com/maps/@43.821393,-79.223364,17z",
+    mapLink: "https://www.google.com/maps/@43.697112,-79.290899,17z",
     kind:   "wishful",  cost: "low",  priority: "medium",
     media:  [
                { src: "watercolor/taylor (20).jpg", caption: "The path gives up at the road" },
@@ -701,18 +701,18 @@ window.TRAIL_PAGE = { SETTINGS: SETTINGS, WORDS: WORDS, WAYPOINTS: WAYPOINTS,
 <circle id="h-141.2-104" cx="2957.6" cy="541.0" r="4" fill="#6f6a5e" opacity=".5"/>
 </g>
 <g id="waypoints">
-<circle id="wp-1" cx="613.6" cy="1252.2" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
-<circle id="wp-2" cx="1079.5" cy="1192.7" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
-<circle id="wp-3" cx="1519.7" cy="1319.2" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
-<circle id="wp-4" cx="1982.9" cy="1387.2" r="9" fill="#fff" stroke="#e84fff" stroke-width="5"/>
-<circle id="wp-5" cx="2330.8" cy="1301.6" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
-<circle id="wp-6" cx="2610.4" cy="1569.7" r="9" fill="#fff" stroke="#e84fff" stroke-width="5"/>
-<circle id="wp-7" cx="2957.6" cy="1272.2" r="9" fill="#fff" stroke="#e84fff" stroke-width="5"/>
+<circle id="wp-1" cx="420.0" cy="1188.3" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
+<circle id="wp-2" cx="2013.8" cy="1418.1" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
+<circle id="wp-3" cx="2173.4" cy="1369.2" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
+<circle id="wp-4" cx="2013.8" cy="1418.1" r="9" fill="#fff" stroke="#e84fff" stroke-width="5"/>
+<circle id="wp-5" cx="2957.6" cy="1211.3" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
+<circle id="wp-6" cx="2480.3" cy="1433.3" r="9" fill="#fff" stroke="#e84fff" stroke-width="5"/>
+<circle id="wp-7" cx="2357.0" cy="1301.6" r="9" fill="#fff" stroke="#e84fff" stroke-width="5"/>
 <circle id="wp-8" cx="2957.6" cy="784.7" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
 </g>
 <g id="crossings">
-<line x1="1600.7" y1="1322.1" x2="1504.7" y2="1322.1" stroke="#3b6ea8" stroke-width="4" opacity=".45"/>
-<circle id="link-1" cx="1504.7" cy="1322.1" r="8" fill="#fff" stroke="#3b6ea8" stroke-width="5"/>
+<line x1="420.0" y1="1188.3" x2="324.0" y2="1188.3" stroke="#3b6ea8" stroke-width="4" opacity=".45"/>
+<circle id="link-1" cx="324.0" cy="1188.3" r="8" fill="#fff" stroke="#3b6ea8" stroke-width="5"/>
 <line x1="2529.5" y1="1566.4" x2="2433.5" y2="1566.4" stroke="#3b6ea8" stroke-width="4" opacity=".45"/>
 <circle id="link-2" cx="2433.5" cy="1566.4" r="8" fill="#fff" stroke="#3b6ea8" stroke-width="5"/>
 </g>
@@ -726,30 +726,30 @@ window.TRAIL_PAGE = { SETTINGS: SETTINGS, WORDS: WORDS, WAYPOINTS: WAYPOINTS,
      there is one card on the site rather than two that drift apart.
      trail-engine.js is everything else a trail page does, and it asks for the
      card the moment it runs, so the card has to be loaded first. -->
-<script src="icons/dials.js?v=9.25"></script>   <!-- the dial drawings icon-life.js animates -->
-<script src="js/icon-life.js?v=9.25"></script>
-<script src="js/waypoint-card.js?v=9.25"></script>
+<script src="icons/dials.js?v=9.26"></script>   <!-- the dial drawings icon-life.js animates -->
+<script src="js/icon-life.js?v=9.26"></script>
+<script src="js/waypoint-card.js?v=9.26"></script>
 <!-- the line from a card to its place on the map. The main map draws the same
      one, from the same file, so the two cannot drift apart. -->
-<script src="js/leader-line.js?v=9.25"></script>
-<script src="js/trail-engine.js?v=9.25"></script>
+<script src="js/leader-line.js?v=9.26"></script>
+<script src="js/trail-engine.js?v=9.26"></script>
 <!-- Neither of these is needed to read a trail, and neither can break one:
      both wait for the engine to say it is ready and reach it only through
      window.TRAIL. Drop either <script> and the page loses that one feature
      and nothing else. -->
-<script src="js/tour-pace.js?v=9.25"></script>
-<script src="js/tour-edge.js?v=9.25"></script>
-<script src="js/remembers.js?v=9.25"></script>
-<script src="js/trail-graph.js?v=9.25"></script>
+<script src="js/tour-pace.js?v=9.26"></script>
+<script src="js/tour-edge.js?v=9.26"></script>
+<script src="js/remembers.js?v=9.26"></script>
+<script src="js/trail-graph.js?v=9.26"></script>
 <!-- THE PEOPLE ON THE TRAIL. players.js holds the drawings, inlined rather
      than fetched because fetch() does not work on file:// and this site is
      checked by double-clicking; player-rig.js is what makes a drawing move.
      Both are silent on their own — nothing happens until somebody asks for a
      player by name, and the rider on the compass is the only one who does yet.
      It asks TRAIL for the walk; nothing in the engine knows it exists. -->
-<script src="js/players.js?v=9.25"></script>
-<script src="js/player-rig.js?v=9.25"></script>
-<script src="js/cyclist.js?v=9.25"></script>
-<script src="js/autoplay.js?v=9.25"></script>
+<script src="js/players.js?v=9.26"></script>
+<script src="js/player-rig.js?v=9.26"></script>
+<script src="js/cyclist.js?v=9.26"></script>
+<script src="js/autoplay.js?v=9.26"></script>
 </body>
 </html>

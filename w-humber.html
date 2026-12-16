@@ -1,9 +1,9 @@
 <!doctype html>
-<!-- Happy Trails v9.25 — built 2026-12-14 20:08 -->
+<!-- Happy Trails v9.26 — built 2026-12-16 13:16 -->
 <html lang="en">
 <!-- ═════════════════════════════════════════════════════════════════════════════
      West Humber — a trail page
-     version 3.2   (PLACEHOLDER)
+     version 3.3   (PLACEHOLDER)
 
      Everything here is temporary except its shape. The map is
      drawn, not surveyed; the stops sit at plausible places along
@@ -28,15 +28,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>West Humber — Happy Trails</title>
 <meta name="description" content="The West Humber branch, running from the river junction out to the north-west through a long chain of parkland.">
-<link rel="stylesheet" href="happy-trails.css?v=9.25">
+<link rel="stylesheet" href="happy-trails.css?v=9.26">
 <!-- how this page looks when someone shares the link, and in a browser tab.
      The image is 1200x630, which is the shape every one of them crops to.
      The addresses have to be absolute: a relative og:image is ignored by most
      scrapers, so a preview that looks right locally comes out blank in Slack.
      They are all built from BASE in paths.py — change it there. -->
-<link rel="icon" href="favicon.svg?v=9.25" type="image/svg+xml">
-<link rel="alternate icon" href="favicon-32.png?v=9.25" sizes="32x32">
-<link rel="apple-touch-icon" href="favicon-180.png?v=9.25">
+<link rel="icon" href="favicon.svg?v=9.26" type="image/svg+xml">
+<link rel="alternate icon" href="favicon-32.png?v=9.26" sizes="32x32">
+<link rel="apple-touch-icon" href="favicon-180.png?v=9.26">
 <meta name="theme-color" content="#1d2124">
 <link rel="canonical" href="https://happytrailstoronto.com/w-humber.html">
 <meta property="og:type" content="website">
@@ -53,7 +53,7 @@
 <meta name="twitter:image" content="https://happytrailstoronto.com/social/w-humber.jpg">
 <!-- Counting visits. Inert until analytics.js names a provider —
      one file, one line, every page. -->
-<script src="js/analytics.js?v=9.25" defer></script>
+<script src="js/analytics.js?v=9.26" defer></script>
 </head>
 <body>
 
@@ -66,7 +66,7 @@
    Only what differs from the defaults in trail-engine.js.                  */
 
 const SETTINGS = {
-  version:        "3.2",
+  version:        "3.3",
   trailLength:    12.1,
   mediaFolder:    "waypoint media/w humber/",
   mapFile:        "maps/w-humber-map.svg",
@@ -122,7 +122,7 @@ const WAYPOINTS = [
     title:  "Steeles",
     metres: 170,
     north:  0,
-    mapLink: "https://www.google.com/maps/@43.588283,-79.158985,17z",
+    mapLink: "https://www.google.com/maps/@43.742751,-79.647419,17z",
     media:  [
                { src: "vids/w humber 1.mp4", caption: "" },
                { src: "watercolor/w humber (10).jpg", caption: "" },
@@ -133,9 +133,9 @@ const WAYPOINTS = [
   {
     marker: "#wp-3",
     title:  "Steeles underpass",
-    metres: 159,
+    metres: 170,
     north:  0,
-    mapLink: "https://www.google.com/maps/@43.705218,-79.300642,17z",
+    mapLink: "https://www.google.com/maps/@43.742751,-79.647419,17z",
     kind:   "wishful",  cost: "high",  priority: "high",
     media:  [
                { src: "vids/w humber 1.mp4", caption: "" },
@@ -147,9 +147,9 @@ const WAYPOINTS = [
   {
     marker: "#wp-4",
     title:  "Finch crossing",
-    metres: 154,
+    metres: 159,
     north:  0,
-    mapLink: "https://www.google.com/maps/@43.842093,-79.477485,17z",
+    mapLink: "https://www.google.com/maps/@43.734900,-79.623522,17z",
     media:  [
                { src: "watercolor/w humber (16).jpg", caption: "" },
                { src: "watercolor/w humber (8).jpg", caption: "" },
@@ -160,10 +160,10 @@ const WAYPOINTS = [
   {
     marker: "#wp-5",
     title:  "Claireville",
-    metres: 150,
+    metres: 170,
     north:  0,
     isMainMapFeatured: true,
-    mapLink: "https://www.google.com/maps/@43.664724,-79.194807,17z",
+    mapLink: "https://www.google.com/maps/@43.742948,-79.647679,17z",
     media:  [
                { src: "watercolor/w humber (13).jpg", caption: "" } ],
     text:   [
@@ -172,9 +172,9 @@ const WAYPOINTS = [
   {
     marker: "#wp-6",
     title:  "Claireville link",
-    metres: 147,
+    metres: 170,
     north:  0,
-    mapLink: "https://www.google.com/maps/@43.811747,-79.508720,17z",
+    mapLink: "https://www.google.com/maps/@43.742948,-79.647679,17z",
     kind:   "wishful",  cost: "medium",  priority: "low",
     media:  [
                { src: "vids/w humber 1.mp4", caption: "" },
@@ -187,9 +187,9 @@ const WAYPOINTS = [
   {
     marker: "#wp-7",
     title:  "Albion Road",
-    metres: 142,
+    metres: 136,
     north:  0,
-    mapLink: "https://www.google.com/maps/@43.639550,-79.262525,17z",
+    mapLink: "https://www.google.com/maps/@43.735788,-79.570792,17z",
     kind:   "wishful",  cost: "medium",  priority: "high",
     media:  [
                { src: "watercolor/w humber (4).jpg", caption: "A road crossing with no signal" },
@@ -200,10 +200,10 @@ const WAYPOINTS = [
   {
     marker: "#wp-8",
     title:  "Humber junction",
-    metres: 131,
+    metres: 129,
     north:  0,
     isMainMapFeatured: true,
-    mapLink: "https://www.google.com/maps/@43.645480,-79.269778,17z",
+    mapLink: "https://www.google.com/maps/@43.727575,-79.554268,17z",
     media:  [
                { src: "watercolor/w humber (9).jpg", caption: "Where the two branches meet" },
                { src: "watercolor/w humber (12).jpg", caption: "" } ],
@@ -765,17 +765,17 @@ window.TRAIL_PAGE = { SETTINGS: SETTINGS, WORDS: WORDS, WAYPOINTS: WAYPOINTS,
 </g>
 <g id="waypoints">
 <circle id="wp-1" cx="916.0" cy="685.6" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
-<circle id="wp-2" cx="1450.5" cy="1220.1" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
-<circle id="wp-3" cx="2027.7" cy="1387.6" r="9" fill="#fff" stroke="#e84fff" stroke-width="5"/>
-<circle id="wp-4" cx="2604.8" cy="1685.8" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
-<circle id="wp-5" cx="3079.2" cy="1740.4" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
-<circle id="wp-6" cx="3710.1" cy="1905.0" r="9" fill="#fff" stroke="#e84fff" stroke-width="5"/>
-<circle id="wp-7" cx="4244.7" cy="1370.4" r="9" fill="#fff" stroke="#e84fff" stroke-width="5"/>
-<circle id="wp-8" cx="4800.5" cy="1803.1" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
+<circle id="wp-2" cx="1002.4" cy="772.0" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
+<circle id="wp-3" cx="1002.4" cy="772.0" r="9" fill="#fff" stroke="#e84fff" stroke-width="5"/>
+<circle id="wp-4" cx="2066.6" cy="1426.5" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
+<circle id="wp-5" cx="991.7" cy="761.3" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
+<circle id="wp-6" cx="991.7" cy="761.3" r="9" fill="#fff" stroke="#e84fff" stroke-width="5"/>
+<circle id="wp-7" cx="4425.4" cy="1428.0" r="9" fill="#fff" stroke="#e84fff" stroke-width="5"/>
+<circle id="wp-8" cx="5136.2" cy="1880.4" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
 </g>
 <g id="crossings">
-<line x1="2116.8" y1="1476.7" x2="2020.8" y2="1476.7" stroke="#3b6ea8" stroke-width="4" opacity=".45"/>
-<circle id="link-1" cx="2020.8" cy="1476.7" r="8" fill="#fff" stroke="#3b6ea8" stroke-width="5"/>
+<line x1="5134.4" y1="1880.4" x2="5038.4" y2="1880.4" stroke="#3b6ea8" stroke-width="4" opacity=".45"/>
+<circle id="link-1" cx="5038.4" cy="1880.4" r="8" fill="#fff" stroke="#3b6ea8" stroke-width="5"/>
 <line x1="3629.7" y1="1906.1" x2="3533.7" y2="1906.1" stroke="#3b6ea8" stroke-width="4" opacity=".45"/>
 <circle id="link-2" cx="3533.7" cy="1906.1" r="8" fill="#fff" stroke="#3b6ea8" stroke-width="5"/>
 </g>
@@ -789,30 +789,30 @@ window.TRAIL_PAGE = { SETTINGS: SETTINGS, WORDS: WORDS, WAYPOINTS: WAYPOINTS,
      there is one card on the site rather than two that drift apart.
      trail-engine.js is everything else a trail page does, and it asks for the
      card the moment it runs, so the card has to be loaded first. -->
-<script src="icons/dials.js?v=9.25"></script>   <!-- the dial drawings icon-life.js animates -->
-<script src="js/icon-life.js?v=9.25"></script>
-<script src="js/waypoint-card.js?v=9.25"></script>
+<script src="icons/dials.js?v=9.26"></script>   <!-- the dial drawings icon-life.js animates -->
+<script src="js/icon-life.js?v=9.26"></script>
+<script src="js/waypoint-card.js?v=9.26"></script>
 <!-- the line from a card to its place on the map. The main map draws the same
      one, from the same file, so the two cannot drift apart. -->
-<script src="js/leader-line.js?v=9.25"></script>
-<script src="js/trail-engine.js?v=9.25"></script>
+<script src="js/leader-line.js?v=9.26"></script>
+<script src="js/trail-engine.js?v=9.26"></script>
 <!-- Neither of these is needed to read a trail, and neither can break one:
      both wait for the engine to say it is ready and reach it only through
      window.TRAIL. Drop either <script> and the page loses that one feature
      and nothing else. -->
-<script src="js/tour-pace.js?v=9.25"></script>
-<script src="js/tour-edge.js?v=9.25"></script>
-<script src="js/remembers.js?v=9.25"></script>
-<script src="js/trail-graph.js?v=9.25"></script>
+<script src="js/tour-pace.js?v=9.26"></script>
+<script src="js/tour-edge.js?v=9.26"></script>
+<script src="js/remembers.js?v=9.26"></script>
+<script src="js/trail-graph.js?v=9.26"></script>
 <!-- THE PEOPLE ON THE TRAIL. players.js holds the drawings, inlined rather
      than fetched because fetch() does not work on file:// and this site is
      checked by double-clicking; player-rig.js is what makes a drawing move.
      Both are silent on their own — nothing happens until somebody asks for a
      player by name, and the rider on the compass is the only one who does yet.
      It asks TRAIL for the walk; nothing in the engine knows it exists. -->
-<script src="js/players.js?v=9.25"></script>
-<script src="js/player-rig.js?v=9.25"></script>
-<script src="js/cyclist.js?v=9.25"></script>
-<script src="js/autoplay.js?v=9.25"></script>
+<script src="js/players.js?v=9.26"></script>
+<script src="js/player-rig.js?v=9.26"></script>
+<script src="js/cyclist.js?v=9.26"></script>
+<script src="js/autoplay.js?v=9.26"></script>
 </body>
 </html>

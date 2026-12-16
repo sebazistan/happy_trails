@@ -1,9 +1,9 @@
 <!doctype html>
-<!-- Happy Trails v9.25 — built 2026-12-14 20:08 -->
+<!-- Happy Trails v9.26 — built 2026-12-16 13:16 -->
 <html lang="en">
 <!-- ═════════════════════════════════════════════════════════════════════════════
      Upper Don Connection — a trail page
-     version 3.2   (PLACEHOLDER)
+     version 3.3   (PLACEHOLDER)
 
      Everything here is temporary except its shape. The map is
      drawn, not surveyed; the stops sit at plausible places along
@@ -28,15 +28,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Upper Don Connection — Happy Trails</title>
 <meta name="description" content="The way west out of the Don without using a road: Wilket Creek up through Sunnybrook and across to the top of the Beltline. A connection rather than a destination, and the network leans on it.">
-<link rel="stylesheet" href="happy-trails.css?v=9.25">
+<link rel="stylesheet" href="happy-trails.css?v=9.26">
 <!-- how this page looks when someone shares the link, and in a browser tab.
      The image is 1200x630, which is the shape every one of them crops to.
      The addresses have to be absolute: a relative og:image is ignored by most
      scrapers, so a preview that looks right locally comes out blank in Slack.
      They are all built from BASE in paths.py — change it there. -->
-<link rel="icon" href="favicon.svg?v=9.25" type="image/svg+xml">
-<link rel="alternate icon" href="favicon-32.png?v=9.25" sizes="32x32">
-<link rel="apple-touch-icon" href="favicon-180.png?v=9.25">
+<link rel="icon" href="favicon.svg?v=9.26" type="image/svg+xml">
+<link rel="alternate icon" href="favicon-32.png?v=9.26" sizes="32x32">
+<link rel="apple-touch-icon" href="favicon-180.png?v=9.26">
 <meta name="theme-color" content="#1d2124">
 <link rel="canonical" href="https://happytrailstoronto.com/upper-don-connection.html">
 <meta property="og:type" content="website">
@@ -53,7 +53,7 @@
 <meta name="twitter:image" content="https://happytrailstoronto.com/social/upper-don-connection.jpg">
 <!-- Counting visits. Inert until analytics.js names a provider —
      one file, one line, every page. -->
-<script src="js/analytics.js?v=9.25" defer></script>
+<script src="js/analytics.js?v=9.26" defer></script>
 </head>
 <body>
 
@@ -66,7 +66,7 @@
    Only what differs from the defaults in trail-engine.js.                  */
 
 const SETTINGS = {
-  version:        "3.2",
+  version:        "3.3",
   trailLength:    7.6,
   mediaFolder:    "waypoint media/upper don connection/",
   mapFile:        "maps/upper-don-connection-map.svg",
@@ -109,7 +109,7 @@ const WAYPOINTS = [
     title:  "Wilket Creek",
     metres: 101,
     north:  0,
-    mapLink: "https://www.google.com/maps/@43.661665,-79.403443,17z",
+    mapLink: "https://www.google.com/maps/@43.721173,-79.352786,17z",
     media:  [
                { src: "watercolor/upper don connection (9).jpg", caption: "" },
                { src: "watercolor/upper don connection (12).jpg", caption: "" },
@@ -134,9 +134,9 @@ const WAYPOINTS = [
   {
     marker: "#wp-3",
     title:  "Leslie crossing",
-    metres: 116,
+    metres: 119,
     north:  0,
-    mapLink: "https://www.google.com/maps/@43.799265,-79.321833,17z",
+    mapLink: "https://www.google.com/maps/@43.719583,-79.350149,17z",
     kind:   "wishful",  cost: "low",  priority: "medium",
     media:  [
                { src: "vids/upper don connection 1.mp4", caption: "" },
@@ -148,10 +148,10 @@ const WAYPOINTS = [
   {
     marker: "#wp-4",
     title:  "Sunnybrook",
-    metres: 132,
+    metres: 107,
     north:  0,
     isMainMapFeatured: true,
-    mapLink: "https://www.google.com/maps/@43.643048,-79.548422,17z",
+    mapLink: "https://www.google.com/maps/@43.722011,-79.364562,17z",
     media:  [
                { src: "watercolor/upper don connection (3).jpg", caption: "" } ],
     text:   [
@@ -160,9 +160,9 @@ const WAYPOINTS = [
   {
     marker: "#wp-5",
     title:  "Bayview gap",
-    metres: 159,
+    metres: 130,
     north:  0,
-    mapLink: "https://www.google.com/maps/@43.784509,-79.135936,17z",
+    mapLink: "https://www.google.com/maps/@43.718669,-79.378479,17z",
     kind:   "wishful",  cost: "high",  priority: "high",
     media:  [
                { src: "vids/upper don connection 1.mp4", caption: "" },
@@ -174,9 +174,9 @@ const WAYPOINTS = [
   {
     marker: "#wp-6",
     title:  "Bayview ramp",
-    metres: 160,
+    metres: 130,
     north:  0,
-    mapLink: "https://www.google.com/maps/@43.652492,-79.478555,17z",
+    mapLink: "https://www.google.com/maps/@43.718669,-79.378479,17z",
     kind:   "wishful",  cost: "medium",  priority: "high",
     media:  [
                { src: "watercolor/upper don connection (8).jpg", caption: "The last hundred metres are stairs" },
@@ -187,9 +187,9 @@ const WAYPOINTS = [
   {
     marker: "#wp-7",
     title:  "Mt. Pleasant",
-    metres: 155,
+    metres: 160,
     north:  0,
-    mapLink: "https://www.google.com/maps/@43.741664,-79.455309,17z",
+    mapLink: "https://www.google.com/maps/@43.712597,-79.391855,17z",
     media:  [
                { src: "watercolor/upper don connection (4).jpg", caption: "The Beltline picks it up" },
                { src: "watercolor/upper don connection (7).jpg", caption: "" } ],
@@ -683,19 +683,19 @@ window.TRAIL_PAGE = { SETTINGS: SETTINGS, WORDS: WORDS, WAYPOINTS: WAYPOINTS,
 <circle id="h-150.6-99" cx="420.0" cy="2062.1" r="4" fill="#6f6a5e" opacity=".5"/>
 </g>
 <g id="waypoints">
-<circle id="wp-1" cx="2588.2" cy="420.1" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
+<circle id="wp-1" cx="2536.0" cy="420.0" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
 <circle id="wp-2" cx="2042.5" cy="420.0" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
-<circle id="wp-3" cx="1496.9" cy="420.0" r="9" fill="#fff" stroke="#e84fff" stroke-width="5"/>
-<circle id="wp-4" cx="1029.0" cy="614.9" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
-<circle id="wp-5" cx="627.8" cy="970.7" r="9" fill="#fff" stroke="#e84fff" stroke-width="5"/>
-<circle id="wp-6" cx="420.0" cy="1338.7" r="9" fill="#fff" stroke="#e84fff" stroke-width="5"/>
-<circle id="wp-7" cx="420.0" cy="1884.3" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
+<circle id="wp-3" cx="2752.0" cy="557.7" r="9" fill="#fff" stroke="#e84fff" stroke-width="5"/>
+<circle id="wp-4" cx="1885.9" cy="420.0" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
+<circle id="wp-5" cx="1046.6" cy="597.4" r="9" fill="#fff" stroke="#e84fff" stroke-width="5"/>
+<circle id="wp-6" cx="1046.6" cy="597.4" r="9" fill="#fff" stroke="#e84fff" stroke-width="5"/>
+<circle id="wp-7" cx="422.3" cy="1023.0" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
 </g>
 <g id="crossings">
-<line x1="1587.9" y1="420.0" x2="1491.9" y2="420.0" stroke="#3b6ea8" stroke-width="4" opacity=".45"/>
-<circle id="link-1" cx="1491.9" cy="420.0" r="8" fill="#fff" stroke="#3b6ea8" stroke-width="5"/>
-<line x1="536.8" y1="970.7" x2="440.8" y2="970.7" stroke="#3b6ea8" stroke-width="4" opacity=".45"/>
-<circle id="link-2" cx="440.8" cy="970.7" r="8" fill="#fff" stroke="#3b6ea8" stroke-width="5"/>
+<line x1="2715.0" y1="520.7" x2="2619.0" y2="520.7" stroke="#3b6ea8" stroke-width="4" opacity=".45"/>
+<circle id="link-1" cx="2619.0" cy="520.7" r="8" fill="#fff" stroke="#3b6ea8" stroke-width="5"/>
+<line x1="420.0" y1="2157.1" x2="324.0" y2="2157.1" stroke="#3b6ea8" stroke-width="4" opacity=".45"/>
+<circle id="link-2" cx="324.0" cy="2157.1" r="8" fill="#fff" stroke="#3b6ea8" stroke-width="5"/>
 </g>
 </svg>
 
@@ -707,30 +707,30 @@ window.TRAIL_PAGE = { SETTINGS: SETTINGS, WORDS: WORDS, WAYPOINTS: WAYPOINTS,
      there is one card on the site rather than two that drift apart.
      trail-engine.js is everything else a trail page does, and it asks for the
      card the moment it runs, so the card has to be loaded first. -->
-<script src="icons/dials.js?v=9.25"></script>   <!-- the dial drawings icon-life.js animates -->
-<script src="js/icon-life.js?v=9.25"></script>
-<script src="js/waypoint-card.js?v=9.25"></script>
+<script src="icons/dials.js?v=9.26"></script>   <!-- the dial drawings icon-life.js animates -->
+<script src="js/icon-life.js?v=9.26"></script>
+<script src="js/waypoint-card.js?v=9.26"></script>
 <!-- the line from a card to its place on the map. The main map draws the same
      one, from the same file, so the two cannot drift apart. -->
-<script src="js/leader-line.js?v=9.25"></script>
-<script src="js/trail-engine.js?v=9.25"></script>
+<script src="js/leader-line.js?v=9.26"></script>
+<script src="js/trail-engine.js?v=9.26"></script>
 <!-- Neither of these is needed to read a trail, and neither can break one:
      both wait for the engine to say it is ready and reach it only through
      window.TRAIL. Drop either <script> and the page loses that one feature
      and nothing else. -->
-<script src="js/tour-pace.js?v=9.25"></script>
-<script src="js/tour-edge.js?v=9.25"></script>
-<script src="js/remembers.js?v=9.25"></script>
-<script src="js/trail-graph.js?v=9.25"></script>
+<script src="js/tour-pace.js?v=9.26"></script>
+<script src="js/tour-edge.js?v=9.26"></script>
+<script src="js/remembers.js?v=9.26"></script>
+<script src="js/trail-graph.js?v=9.26"></script>
 <!-- THE PEOPLE ON THE TRAIL. players.js holds the drawings, inlined rather
      than fetched because fetch() does not work on file:// and this site is
      checked by double-clicking; player-rig.js is what makes a drawing move.
      Both are silent on their own — nothing happens until somebody asks for a
      player by name, and the rider on the compass is the only one who does yet.
      It asks TRAIL for the walk; nothing in the engine knows it exists. -->
-<script src="js/players.js?v=9.25"></script>
-<script src="js/player-rig.js?v=9.25"></script>
-<script src="js/cyclist.js?v=9.25"></script>
-<script src="js/autoplay.js?v=9.25"></script>
+<script src="js/players.js?v=9.26"></script>
+<script src="js/player-rig.js?v=9.26"></script>
+<script src="js/cyclist.js?v=9.26"></script>
+<script src="js/autoplay.js?v=9.26"></script>
 </body>
 </html>

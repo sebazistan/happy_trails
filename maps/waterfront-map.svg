@@ -622,22 +622,22 @@
 <circle id="h-77.8-253" cx="8424.7" cy="477.9" r="4" fill="#6f6a5e" opacity=".5"/>
 </g>
 <g id="waypoints">
-<circle id="wp-1" cx="758.8" cy="2419.8" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
-<circle id="wp-2" cx="1696.9" cy="2449.6" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
-<circle id="wp-3" cx="2501.8" cy="2824.6" r="9" fill="#fff" stroke="#e84fff" stroke-width="5"/>
-<circle id="wp-4" cx="3340.1" cy="2515.4" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
-<circle id="wp-5" cx="4196.8" cy="2250.9" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
-<circle id="wp-6" cx="5029.2" cy="1942.3" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
-<circle id="wp-7" cx="5748.6" cy="1801.0" r="9" fill="#fff" stroke="#e84fff" stroke-width="5"/>
+<circle id="wp-1" cx="476.9" cy="2701.0" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
+<circle id="wp-2" cx="1091.3" cy="2404.6" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
+<circle id="wp-3" cx="1091.3" cy="2404.6" r="9" fill="#fff" stroke="#e84fff" stroke-width="5"/>
+<circle id="wp-4" cx="3471.8" cy="2394.3" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
+<circle id="wp-5" cx="4891.1" cy="2080.3" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
+<circle id="wp-6" cx="5481.6" cy="1939.2" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
+<circle id="wp-7" cx="5481.6" cy="1939.2" r="9" fill="#fff" stroke="#e84fff" stroke-width="5"/>
 <circle id="wp-8" cx="6425.5" cy="1124.1" r="9" fill="#fff" stroke="#e84fff" stroke-width="5"/>
-<circle id="wp-9" cx="7278.2" cy="1000.3" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
-<circle id="wp-10" cx="8144.1" cy="758.5" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
+<circle id="wp-9" cx="7356.7" cy="958.9" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
+<circle id="wp-10" cx="7978.4" cy="797.8" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
 </g>
 <g id="crossings">
-<line x1="2035.3" y1="2788.0" x2="1939.3" y2="2788.0" stroke="#3b6ea8" stroke-width="4" opacity=".45"/>
-<circle id="link-1" cx="1939.3" cy="2788.0" r="8" fill="#fff" stroke="#3b6ea8" stroke-width="5"/>
-<line x1="3750.4" y1="2336.1" x2="3654.4" y2="2336.1" stroke="#3b6ea8" stroke-width="4" opacity=".45"/>
-<circle id="link-2" cx="3654.4" cy="2336.1" r="8" fill="#fff" stroke="#3b6ea8" stroke-width="5"/>
+<line x1="423.4" y1="2754.5" x2="327.4" y2="2754.5" stroke="#3b6ea8" stroke-width="4" opacity=".45"/>
+<circle id="link-1" cx="327.4" cy="2754.5" r="8" fill="#fff" stroke="#3b6ea8" stroke-width="5"/>
+<line x1="5887.4" y1="1662.2" x2="5791.4" y2="1662.2" stroke="#3b6ea8" stroke-width="4" opacity=".45"/>
+<circle id="link-2" cx="5791.4" cy="1662.2" r="8" fill="#fff" stroke="#3b6ea8" stroke-width="5"/>
 <line x1="5388.9" y1="1846.5" x2="5292.9" y2="1846.5" stroke="#3b6ea8" stroke-width="4" opacity=".45"/>
 <circle id="link-3" cx="5292.9" cy="1846.5" r="8" fill="#fff" stroke="#3b6ea8" stroke-width="5"/>
 <line x1="6893.1" y1="1090.4" x2="6797.1" y2="1090.4" stroke="#8c3aba" stroke-width="4" opacity=".45"/>

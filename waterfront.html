@@ -1,9 +1,9 @@
 <!doctype html>
-<!-- Happy Trails v9.25 — built 2026-12-14 20:08 -->
+<!-- Happy Trails v9.26 — built 2026-12-16 13:16 -->
 <html lang="en">
 <!-- ═════════════════════════════════════════════════════════════════════════════
      Waterfront — a trail page
-     version 2.11   (PLACEHOLDER)
+     version 2.12   (PLACEHOLDER)
 
      Everything here is temporary except its shape. The map is
      drawn, not surveyed; the stops sit at plausible places along
@@ -28,15 +28,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Waterfront — Happy Trails</title>
 <meta name="description" content="The lake shore from end to end. Flat, busy, and the spine that every other trail in the city eventually connects to.">
-<link rel="stylesheet" href="happy-trails.css?v=9.25">
+<link rel="stylesheet" href="happy-trails.css?v=9.26">
 <!-- how this page looks when someone shares the link, and in a browser tab.
      The image is 1200x630, which is the shape every one of them crops to.
      The addresses have to be absolute: a relative og:image is ignored by most
      scrapers, so a preview that looks right locally comes out blank in Slack.
      They are all built from BASE in paths.py — change it there. -->
-<link rel="icon" href="favicon.svg?v=9.25" type="image/svg+xml">
-<link rel="alternate icon" href="favicon-32.png?v=9.25" sizes="32x32">
-<link rel="apple-touch-icon" href="favicon-180.png?v=9.25">
+<link rel="icon" href="favicon.svg?v=9.26" type="image/svg+xml">
+<link rel="alternate icon" href="favicon-32.png?v=9.26" sizes="32x32">
+<link rel="apple-touch-icon" href="favicon-180.png?v=9.26">
 <meta name="theme-color" content="#1d2124">
 <link rel="canonical" href="https://happytrailstoronto.com/waterfront.html">
 <meta property="og:type" content="website">
@@ -53,7 +53,7 @@
 <meta name="twitter:image" content="https://happytrailstoronto.com/social/waterfront.jpg">
 <!-- Counting visits. Inert until analytics.js names a provider —
      one file, one line, every page. -->
-<script src="js/analytics.js?v=9.25" defer></script>
+<script src="js/analytics.js?v=9.26" defer></script>
 </head>
 <body>
 
@@ -66,7 +66,7 @@
    Only what differs from the defaults in trail-engine.js.                  */
 
 const SETTINGS = {
-  version:        "2.11",
+  version:        "2.12",
   trailLength:    19.1,
   mediaFolder:    "waypoint media/waterfront/",
   mapFile:        "maps/waterfront-map.svg",
@@ -109,9 +109,9 @@ const WAYPOINTS = [
   {
     marker: "#wp-1",
     title:  "Humber Bay",
-    metres: 77,
+    metres: 80,
     north:  0,
-    mapLink: "https://www.google.com/maps/@43.739679,-79.264081,17z",
+    mapLink: "https://www.google.com/maps/@43.631215,-79.471857,17z",
     media:  [
                { src: "watercolor/waterfront (11).jpg", caption: "" },
                { src: "watercolor/waterfront (1).jpg", caption: "" },
@@ -122,10 +122,10 @@ const WAYPOINTS = [
   {
     marker: "#wp-2",
     title:  "Sunnyside",
-    metres: 77,
+    metres: 78,
     north:  0,
     isMainMapFeatured: true,
-    mapLink: "https://www.google.com/maps/@43.818048,-79.373461,17z",
+    mapLink: "https://www.google.com/maps/@43.637858,-79.457332,17z",
     media:  [
                { src: "watercolor/waterfront (9).jpg", caption: "" },
                { src: "watercolor/waterfront (8).jpg", caption: "" },
@@ -138,7 +138,7 @@ const WAYPOINTS = [
     title:  "Sunnyside pinch",
     metres: 78,
     north:  0,
-    mapLink: "https://www.google.com/maps/@43.625824,-79.462345,17z",
+    mapLink: "https://www.google.com/maps/@43.637858,-79.457332,17z",
     kind:   "wishful",  cost: "high",  priority: "high",
     media:  [
                { src: "watercolor/waterfront (5).jpg", caption: "" },
@@ -150,9 +150,9 @@ const WAYPOINTS = [
   {
     marker: "#wp-4",
     title:  "Bathurst Quay",
-    metres: 75,
+    metres: 79,
     north:  0,
-    mapLink: "https://www.google.com/maps/@43.715945,-79.428525,17z",
+    mapLink: "https://www.google.com/maps/@43.635753,-79.398011,17z",
     media:  [
                { src: "watercolor/waterfront (10).jpg", caption: "" },
                { src: "watercolor/waterfront (3).jpg", caption: "" },
@@ -166,7 +166,7 @@ const WAYPOINTS = [
     metres: 75,
     north:  0,
     isMainMapFeatured: true,
-    mapLink: "https://www.google.com/maps/@43.700305,-79.589144,17z",
+    mapLink: "https://www.google.com/maps/@43.644130,-79.367919,17z",
     media:  [
                { src: "watercolor/waterfront (13).jpg", caption: "" },
                { src: "watercolor/waterfront (12).jpg", caption: "" },
@@ -177,9 +177,9 @@ const WAYPOINTS = [
   {
     marker: "#wp-6",
     title:  "Cherry Street",
-    metres: 78,
+    metres: 74,
     north:  0,
-    mapLink: "https://www.google.com/maps/@43.742573,-79.316387,17z",
+    mapLink: "https://www.google.com/maps/@43.644861,-79.353672,17z",
     media:  [
                { src: "watercolor/waterfront (7).jpg", caption: "" } ],
     text:   [
@@ -188,9 +188,9 @@ const WAYPOINTS = [
   {
     marker: "#wp-7",
     title:  "Cherry Street link",
-    metres: 76,
+    metres: 74,
     north:  0,
-    mapLink: "https://www.google.com/maps/@43.599566,-79.284122,17z",
+    mapLink: "https://www.google.com/maps/@43.644861,-79.353672,17z",
     kind:   "wishful",  cost: "medium",  priority: "high",
     media:  [
                { src: "watercolor/waterfront (6).jpg", caption: "" },
@@ -218,7 +218,7 @@ const WAYPOINTS = [
     title:  "Ashbridges",
     metres: 76,
     north:  0,
-    mapLink: "https://www.google.com/maps/@43.695165,-79.440883,17z",
+    mapLink: "https://www.google.com/maps/@43.659703,-79.310119,17z",
     media:  [
                { src: "watercolor/waterfront (10).jpg", caption: "Wide and fast again" },
                { src: "watercolor/waterfront (9).jpg", caption: "" } ],
@@ -228,10 +228,10 @@ const WAYPOINTS = [
   {
     marker: "#wp-10",
     title:  "The Beaches",
-    metres: 77,
+    metres: 76,
     north:  0,
     isMainMapFeatured: true,
-    mapLink: "https://www.google.com/maps/@43.716547,-79.577751,17z",
+    mapLink: "https://www.google.com/maps/@43.665933,-79.299222,17z",
     media:  [
                { src: "watercolor/waterfront (4).jpg", caption: "The boardwalk begins" },
                { src: "watercolor/waterfront (14).jpg", caption: "" } ],
@@ -871,22 +871,22 @@ window.TRAIL_PAGE = { SETTINGS: SETTINGS, WORDS: WORDS, WAYPOINTS: WAYPOINTS,
 <circle id="h-77.8-253" cx="8424.7" cy="477.9" r="4" fill="#6f6a5e" opacity=".5"/>
 </g>
 <g id="waypoints">
-<circle id="wp-1" cx="758.8" cy="2419.8" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
-<circle id="wp-2" cx="1696.9" cy="2449.6" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
-<circle id="wp-3" cx="2501.8" cy="2824.6" r="9" fill="#fff" stroke="#e84fff" stroke-width="5"/>
-<circle id="wp-4" cx="3340.1" cy="2515.4" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
-<circle id="wp-5" cx="4196.8" cy="2250.9" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
-<circle id="wp-6" cx="5029.2" cy="1942.3" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
-<circle id="wp-7" cx="5748.6" cy="1801.0" r="9" fill="#fff" stroke="#e84fff" stroke-width="5"/>
+<circle id="wp-1" cx="476.9" cy="2701.0" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
+<circle id="wp-2" cx="1091.3" cy="2404.6" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
+<circle id="wp-3" cx="1091.3" cy="2404.6" r="9" fill="#fff" stroke="#e84fff" stroke-width="5"/>
+<circle id="wp-4" cx="3471.8" cy="2394.3" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
+<circle id="wp-5" cx="4891.1" cy="2080.3" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
+<circle id="wp-6" cx="5481.6" cy="1939.2" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
+<circle id="wp-7" cx="5481.6" cy="1939.2" r="9" fill="#fff" stroke="#e84fff" stroke-width="5"/>
 <circle id="wp-8" cx="6425.5" cy="1124.1" r="9" fill="#fff" stroke="#e84fff" stroke-width="5"/>
-<circle id="wp-9" cx="7278.2" cy="1000.3" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
-<circle id="wp-10" cx="8144.1" cy="758.5" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
+<circle id="wp-9" cx="7356.7" cy="958.9" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
+<circle id="wp-10" cx="7978.4" cy="797.8" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
 </g>
 <g id="crossings">
-<line x1="2035.3" y1="2788.0" x2="1939.3" y2="2788.0" stroke="#3b6ea8" stroke-width="4" opacity=".45"/>
-<circle id="link-1" cx="1939.3" cy="2788.0" r="8" fill="#fff" stroke="#3b6ea8" stroke-width="5"/>
-<line x1="3750.4" y1="2336.1" x2="3654.4" y2="2336.1" stroke="#3b6ea8" stroke-width="4" opacity=".45"/>
-<circle id="link-2" cx="3654.4" cy="2336.1" r="8" fill="#fff" stroke="#3b6ea8" stroke-width="5"/>
+<line x1="423.4" y1="2754.5" x2="327.4" y2="2754.5" stroke="#3b6ea8" stroke-width="4" opacity=".45"/>
+<circle id="link-1" cx="327.4" cy="2754.5" r="8" fill="#fff" stroke="#3b6ea8" stroke-width="5"/>
+<line x1="5887.4" y1="1662.2" x2="5791.4" y2="1662.2" stroke="#3b6ea8" stroke-width="4" opacity=".45"/>
+<circle id="link-2" cx="5791.4" cy="1662.2" r="8" fill="#fff" stroke="#3b6ea8" stroke-width="5"/>
 <line x1="5388.9" y1="1846.5" x2="5292.9" y2="1846.5" stroke="#3b6ea8" stroke-width="4" opacity=".45"/>
 <circle id="link-3" cx="5292.9" cy="1846.5" r="8" fill="#fff" stroke="#3b6ea8" stroke-width="5"/>
 <line x1="6893.1" y1="1090.4" x2="6797.1" y2="1090.4" stroke="#8c3aba" stroke-width="4" opacity=".45"/>
@@ -902,30 +902,30 @@ window.TRAIL_PAGE = { SETTINGS: SETTINGS, WORDS: WORDS, WAYPOINTS: WAYPOINTS,
      there is one card on the site rather than two that drift apart.
      trail-engine.js is everything else a trail page does, and it asks for the
      card the moment it runs, so the card has to be loaded first. -->
-<script src="icons/dials.js?v=9.25"></script>   <!-- the dial drawings icon-life.js animates -->
-<script src="js/icon-life.js?v=9.25"></script>
-<script src="js/waypoint-card.js?v=9.25"></script>
+<script src="icons/dials.js?v=9.26"></script>   <!-- the dial drawings icon-life.js animates -->
+<script src="js/icon-life.js?v=9.26"></script>
+<script src="js/waypoint-card.js?v=9.26"></script>
 <!-- the line from a card to its place on the map. The main map draws the same
      one, from the same file, so the two cannot drift apart. -->
-<script src="js/leader-line.js?v=9.25"></script>
-<script src="js/trail-engine.js?v=9.25"></script>
+<script src="js/leader-line.js?v=9.26"></script>
+<script src="js/trail-engine.js?v=9.26"></script>
 <!-- Neither of these is needed to read a trail, and neither can break one:
      both wait for the engine to say it is ready and reach it only through
      window.TRAIL. Drop either <script> and the page loses that one feature
      and nothing else. -->
-<script src="js/tour-pace.js?v=9.25"></script>
-<script src="js/tour-edge.js?v=9.25"></script>
-<script src="js/remembers.js?v=9.25"></script>
-<script src="js/trail-graph.js?v=9.25"></script>
+<script src="js/tour-pace.js?v=9.26"></script>
+<script src="js/tour-edge.js?v=9.26"></script>
+<script src="js/remembers.js?v=9.26"></script>
+<script src="js/trail-graph.js?v=9.26"></script>
 <!-- THE PEOPLE ON THE TRAIL. players.js holds the drawings, inlined rather
      than fetched because fetch() does not work on file:// and this site is
      checked by double-clicking; player-rig.js is what makes a drawing move.
      Both are silent on their own — nothing happens until somebody asks for a
      player by name, and the rider on the compass is the only one who does yet.
      It asks TRAIL for the walk; nothing in the engine knows it exists. -->
-<script src="js/players.js?v=9.25"></script>
-<script src="js/player-rig.js?v=9.25"></script>
-<script src="js/cyclist.js?v=9.25"></script>
-<script src="js/autoplay.js?v=9.25"></script>
+<script src="js/players.js?v=9.26"></script>
+<script src="js/player-rig.js?v=9.26"></script>
+<script src="js/cyclist.js?v=9.26"></script>
+<script src="js/autoplay.js?v=9.26"></script>
 </body>
 </html>

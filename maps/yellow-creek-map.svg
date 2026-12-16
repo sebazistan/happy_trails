@@ -416,15 +416,15 @@
 <circle id="h-113.0-41" cx="420.0" cy="867.3" r="4" fill="#6f6a5e" opacity=".5"/>
 </g>
 <g id="waypoints">
-<circle id="wp-1" cx="1065.1" cy="1405.8" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
-<circle id="wp-2" cx="798.3" cy="1579.5" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
-<circle id="wp-3" cx="573.6" cy="1277.7" r="9" fill="#fff" stroke="#e84fff" stroke-width="5"/>
+<circle id="wp-1" cx="1065.1" cy="1235.5" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
+<circle id="wp-2" cx="573.6" cy="1208.9" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
+<circle id="wp-3" cx="686.8" cy="1504.8" r="9" fill="#fff" stroke="#e84fff" stroke-width="5"/>
 <circle id="wp-4" cx="424.9" cy="971.3" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
 </g>
 <g id="crossings">
-<line x1="866.7" y1="1579.5" x2="770.7" y2="1579.5" stroke="#3b6ea8" stroke-width="4" opacity=".45"/>
-<circle id="link-1" cx="770.7" cy="1579.5" r="8" fill="#fff" stroke="#3b6ea8" stroke-width="5"/>
-<line x1="573.6" y1="1209.3" x2="477.6" y2="1209.3" stroke="#3b6ea8" stroke-width="4" opacity=".45"/>
-<circle id="link-2" cx="477.6" cy="1209.3" r="8" fill="#fff" stroke="#3b6ea8" stroke-width="5"/>
+<line x1="1065.1" y1="1345.7" x2="969.1" y2="1345.7" stroke="#3b6ea8" stroke-width="4" opacity=".45"/>
+<circle id="link-1" cx="969.1" cy="1345.7" r="8" fill="#fff" stroke="#3b6ea8" stroke-width="5"/>
+<line x1="1064.4" y1="1519.3" x2="968.4" y2="1519.3" stroke="#3b6ea8" stroke-width="4" opacity=".45"/>
+<circle id="link-2" cx="968.4" cy="1519.3" r="8" fill="#fff" stroke="#3b6ea8" stroke-width="5"/>
 </g>
 </svg>

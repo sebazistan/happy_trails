@@ -481,18 +481,18 @@
 <circle id="h-141.2-104" cx="2957.6" cy="541.0" r="4" fill="#6f6a5e" opacity=".5"/>
 </g>
 <g id="waypoints">
-<circle id="wp-1" cx="613.6" cy="1252.2" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
-<circle id="wp-2" cx="1079.5" cy="1192.7" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
-<circle id="wp-3" cx="1519.7" cy="1319.2" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
-<circle id="wp-4" cx="1982.9" cy="1387.2" r="9" fill="#fff" stroke="#e84fff" stroke-width="5"/>
-<circle id="wp-5" cx="2330.8" cy="1301.6" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
-<circle id="wp-6" cx="2610.4" cy="1569.7" r="9" fill="#fff" stroke="#e84fff" stroke-width="5"/>
-<circle id="wp-7" cx="2957.6" cy="1272.2" r="9" fill="#fff" stroke="#e84fff" stroke-width="5"/>
+<circle id="wp-1" cx="420.0" cy="1188.3" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
+<circle id="wp-2" cx="2013.8" cy="1418.1" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
+<circle id="wp-3" cx="2173.4" cy="1369.2" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
+<circle id="wp-4" cx="2013.8" cy="1418.1" r="9" fill="#fff" stroke="#e84fff" stroke-width="5"/>
+<circle id="wp-5" cx="2957.6" cy="1211.3" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
+<circle id="wp-6" cx="2480.3" cy="1433.3" r="9" fill="#fff" stroke="#e84fff" stroke-width="5"/>
+<circle id="wp-7" cx="2357.0" cy="1301.6" r="9" fill="#fff" stroke="#e84fff" stroke-width="5"/>
 <circle id="wp-8" cx="2957.6" cy="784.7" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
 </g>
 <g id="crossings">
-<line x1="1600.7" y1="1322.1" x2="1504.7" y2="1322.1" stroke="#3b6ea8" stroke-width="4" opacity=".45"/>
-<circle id="link-1" cx="1504.7" cy="1322.1" r="8" fill="#fff" stroke="#3b6ea8" stroke-width="5"/>
+<line x1="420.0" y1="1188.3" x2="324.0" y2="1188.3" stroke="#3b6ea8" stroke-width="4" opacity=".45"/>
+<circle id="link-1" cx="324.0" cy="1188.3" r="8" fill="#fff" stroke="#3b6ea8" stroke-width="5"/>
 <line x1="2529.5" y1="1566.4" x2="2433.5" y2="1566.4" stroke="#3b6ea8" stroke-width="4" opacity=".45"/>
 <circle id="link-2" cx="2433.5" cy="1566.4" r="8" fill="#fff" stroke="#3b6ea8" stroke-width="5"/>
 </g>

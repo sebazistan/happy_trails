@@ -544,17 +544,17 @@
 </g>
 <g id="waypoints">
 <circle id="wp-1" cx="916.0" cy="685.6" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
-<circle id="wp-2" cx="1450.5" cy="1220.1" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
-<circle id="wp-3" cx="2027.7" cy="1387.6" r="9" fill="#fff" stroke="#e84fff" stroke-width="5"/>
-<circle id="wp-4" cx="2604.8" cy="1685.8" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
-<circle id="wp-5" cx="3079.2" cy="1740.4" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
-<circle id="wp-6" cx="3710.1" cy="1905.0" r="9" fill="#fff" stroke="#e84fff" stroke-width="5"/>
-<circle id="wp-7" cx="4244.7" cy="1370.4" r="9" fill="#fff" stroke="#e84fff" stroke-width="5"/>
-<circle id="wp-8" cx="4800.5" cy="1803.1" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
+<circle id="wp-2" cx="1002.4" cy="772.0" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
+<circle id="wp-3" cx="1002.4" cy="772.0" r="9" fill="#fff" stroke="#e84fff" stroke-width="5"/>
+<circle id="wp-4" cx="2066.6" cy="1426.5" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
+<circle id="wp-5" cx="991.7" cy="761.3" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
+<circle id="wp-6" cx="991.7" cy="761.3" r="9" fill="#fff" stroke="#e84fff" stroke-width="5"/>
+<circle id="wp-7" cx="4425.4" cy="1428.0" r="9" fill="#fff" stroke="#e84fff" stroke-width="5"/>
+<circle id="wp-8" cx="5136.2" cy="1880.4" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
 </g>
 <g id="crossings">
-<line x1="2116.8" y1="1476.7" x2="2020.8" y2="1476.7" stroke="#3b6ea8" stroke-width="4" opacity=".45"/>
-<circle id="link-1" cx="2020.8" cy="1476.7" r="8" fill="#fff" stroke="#3b6ea8" stroke-width="5"/>
+<line x1="5134.4" y1="1880.4" x2="5038.4" y2="1880.4" stroke="#3b6ea8" stroke-width="4" opacity=".45"/>
+<circle id="link-1" cx="5038.4" cy="1880.4" r="8" fill="#fff" stroke="#3b6ea8" stroke-width="5"/>
 <line x1="3629.7" y1="1906.1" x2="3533.7" y2="1906.1" stroke="#3b6ea8" stroke-width="4" opacity=".45"/>
 <circle id="link-2" cx="3533.7" cy="1906.1" r="8" fill="#fff" stroke="#3b6ea8" stroke-width="5"/>
 </g>

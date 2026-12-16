@@ -1,9 +1,9 @@
 <!doctype html>
-<!-- Happy Trails v9.25 — built 2026-12-14 20:08 -->
+<!-- Happy Trails v9.26 — built 2026-12-16 13:16 -->
 <html lang="en">
 <!-- ═════════════════════════════════════════════════════════════════════════════
      Lower Don — a trail page
-     version 3.2   (PLACEHOLDER)
+     version 3.3   (PLACEHOLDER)
 
      Everything here is temporary except its shape. The map is
      drawn, not surveyed; the stops sit at plausible places along
@@ -28,15 +28,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Lower Don — Happy Trails</title>
 <meta name="description" content="From the forks down the Don valley to the harbour — the busiest valley route in the city, and the one with the most unfinished edges.">
-<link rel="stylesheet" href="happy-trails.css?v=9.25">
+<link rel="stylesheet" href="happy-trails.css?v=9.26">
 <!-- how this page looks when someone shares the link, and in a browser tab.
      The image is 1200x630, which is the shape every one of them crops to.
      The addresses have to be absolute: a relative og:image is ignored by most
      scrapers, so a preview that looks right locally comes out blank in Slack.
      They are all built from BASE in paths.py — change it there. -->
-<link rel="icon" href="favicon.svg?v=9.25" type="image/svg+xml">
-<link rel="alternate icon" href="favicon-32.png?v=9.25" sizes="32x32">
-<link rel="apple-touch-icon" href="favicon-180.png?v=9.25">
+<link rel="icon" href="favicon.svg?v=9.26" type="image/svg+xml">
+<link rel="alternate icon" href="favicon-32.png?v=9.26" sizes="32x32">
+<link rel="apple-touch-icon" href="favicon-180.png?v=9.26">
 <meta name="theme-color" content="#1d2124">
 <link rel="canonical" href="https://happytrailstoronto.com/lower-don.html">
 <meta property="og:type" content="website">
@@ -53,7 +53,7 @@
 <meta name="twitter:image" content="https://happytrailstoronto.com/social/lower-don.jpg">
 <!-- Counting visits. Inert until analytics.js names a provider —
      one file, one line, every page. -->
-<script src="js/analytics.js?v=9.25" defer></script>
+<script src="js/analytics.js?v=9.26" defer></script>
 </head>
 <body>
 
@@ -66,7 +66,7 @@
    Only what differs from the defaults in trail-engine.js.                  */
 
 const SETTINGS = {
-  version:        "3.2",
+  version:        "3.3",
   trailLength:    8.0,
   mediaFolder:    "waypoint media/lower don/",
   mapFile:        "maps/lower-don-map.svg",
@@ -108,9 +108,9 @@ const WAYPOINTS = [
   {
     marker: "#wp-1",
     title:  "The Forks",
-    metres: 88,
+    metres: 89,
     north:  0,
-    mapLink: "https://www.google.com/maps/@43.817244,-79.582407,17z",
+    mapLink: "https://www.google.com/maps/@43.703789,-79.333478,17z",
     media:  [
                { src: "watercolor/don (108).jpg", caption: "" },
                { src: "watercolor/don (104).jpg", caption: "" },
@@ -121,9 +121,9 @@ const WAYPOINTS = [
   {
     marker: "#wp-2",
     title:  "Half Mile Bridge",
-    metres: 84,
+    metres: 82,
     north:  0,
-    mapLink: "https://www.google.com/maps/@43.599527,-79.120452,17z",
+    mapLink: "https://www.google.com/maps/@43.683173,-79.362888,17z",
     kind:   "wishful",  cost: "medium",  priority: "high",
     media:  [
                { before: "watercolor/don (110).jpg", after: "watercolor/don (113).jpg", caption: "Decommissioned, and ready" } ],
@@ -133,10 +133,10 @@ const WAYPOINTS = [
   {
     marker: "#wp-3",
     title:  "Brick Works",
-    metres: 83,
+    metres: 78,
     north:  0,
     isMainMapFeatured: true,
-    mapLink: "https://www.google.com/maps/@43.631221,-79.263703,17z",
+    mapLink: "https://www.google.com/maps/@43.682804,-79.363883,17z",
     media:  [
                { src: "watercolor/don (91).jpg", caption: "" },
                { src: "watercolor/don (86).jpg", caption: "" },
@@ -147,9 +147,9 @@ const WAYPOINTS = [
   {
     marker: "#wp-4",
     title:  "Brick Works ramp",
-    metres: 85,
+    metres: 78,
     north:  0,
-    mapLink: "https://www.google.com/maps/@43.841450,-79.594219,17z",
+    mapLink: "https://www.google.com/maps/@43.682804,-79.363883,17z",
     kind:   "wishful",  cost: "medium",  priority: "high",
     media:  [
                { src: "watercolor/don (56).jpg", caption: "" },
@@ -161,9 +161,9 @@ const WAYPOINTS = [
   {
     marker: "#wp-5",
     title:  "Bloor viaduct",
-    metres: 81,
+    metres: 80,
     north:  0,
-    mapLink: "https://www.google.com/maps/@43.751399,-79.388097,17z",
+    mapLink: "https://www.google.com/maps/@43.675400,-79.362663,17z",
     media:  [
                { src: "vids/demo video (2).mp4", caption: "" },
                { src: "watercolor/don (67).jpg", caption: "" },
@@ -177,7 +177,7 @@ const WAYPOINTS = [
     metres: 78,
     north:  0,
     isMainMapFeatured: true,
-    mapLink: "https://www.google.com/maps/@43.790535,-79.448551,17z",
+    mapLink: "https://www.google.com/maps/@43.669323,-79.357626,17z",
     media:  [
                { src: "vids/demo video (2).mp4", caption: "" },
                { src: "watercolor/don (74).jpg", caption: "" },
@@ -188,9 +188,9 @@ const WAYPOINTS = [
   {
     marker: "#wp-7",
     title:  "Corktown Common",
-    metres: 80,
+    metres: 79,
     north:  0,
-    mapLink: "https://www.google.com/maps/@43.702229,-79.622289,17z",
+    mapLink: "https://www.google.com/maps/@43.653038,-79.351694,17z",
     media:  [
                { src: "vids/demo video (2).mp4", caption: "" },
                { src: "watercolor/don (72).jpg", caption: "" },
@@ -201,9 +201,9 @@ const WAYPOINTS = [
   {
     marker: "#wp-8",
     title:  "Corktown link",
-    metres: 76,
+    metres: 78,
     north:  0,
-    mapLink: "https://www.google.com/maps/@43.729229,-79.421264,17z",
+    mapLink: "https://www.google.com/maps/@43.653712,-79.351184,17z",
     kind:   "wishful",  cost: "low",  priority: "high",
     media:  [
                { src: "watercolor/don (1).jpg", caption: "A hundred metres to the Waterfront" },
@@ -700,52 +700,52 @@ window.TRAIL_PAGE = { SETTINGS: SETTINGS, WORDS: WORDS, WAYPOINTS: WAYPOINTS,
 <circle id="h-85.2-13" cx="1410.7" cy="843.7" r="4" fill="#6f6a5e" opacity=".5"/>
 <circle id="h-85.0-16" cx="1326.1" cy="928.4" r="4" fill="#6f6a5e" opacity=".5"/>
 <circle id="h-85.5-19" cx="1249.2" cy="1005.2" r="4" fill="#6f6a5e" opacity=".5"/>
-<circle id="h-96.4-22" cx="1156.7" cy="1097.7" r="4" fill="#6f6a5e" opacity=".5"/>
-<circle id="h-87.6-26" cx="1032.1" cy="1141.9" r="4" fill="#6f6a5e" opacity=".5"/>
-<circle id="h-83.0-29" cx="923.9" cy="1141.9" r="4" fill="#6f6a5e" opacity=".5"/>
-<circle id="h-84.7-32" cx="815.5" cy="1141.9" r="4" fill="#6f6a5e" opacity=".5"/>
-<circle id="h-88.0-35" cx="702.7" cy="1141.9" r="4" fill="#6f6a5e" opacity=".5"/>
-<circle id="h-85.1-38" cx="590.2" cy="1141.9" r="4" fill="#6f6a5e" opacity=".5"/>
-<circle id="h-84.5-41" cx="499.6" cy="1195.2" r="4" fill="#6f6a5e" opacity=".5"/>
-<circle id="h-81.9-44" cx="497.4" cy="1301.7" r="4" fill="#6f6a5e" opacity=".5"/>
-<circle id="h-81.2-47" cx="497.4" cy="1411.7" r="4" fill="#6f6a5e" opacity=".5"/>
-<circle id="h-80.7-50" cx="497.4" cy="1556.6" r="4" fill="#6f6a5e" opacity=".5"/>
-<circle id="h-78.1-54" cx="497.4" cy="1675.2" r="4" fill="#6f6a5e" opacity=".5"/>
-<circle id="h-77.8-57" cx="497.4" cy="1786.4" r="4" fill="#6f6a5e" opacity=".5"/>
-<circle id="h-76.9-60" cx="497.4" cy="1908.8" r="4" fill="#6f6a5e" opacity=".5"/>
-<circle id="h-78.4-63" cx="510.3" cy="2013.5" r="4" fill="#6f6a5e" opacity=".5"/>
-<circle id="h-79.9-66" cx="587.8" cy="2092.5" r="4" fill="#6f6a5e" opacity=".5"/>
-<circle id="h-81.2-69" cx="675.6" cy="2180.3" r="4" fill="#6f6a5e" opacity=".5"/>
-<circle id="h-79.3-73" cx="775.1" cy="2279.8" r="4" fill="#6f6a5e" opacity=".5"/>
-<circle id="h-80.7-76" cx="854.4" cy="2359.1" r="4" fill="#6f6a5e" opacity=".5"/>
-<circle id="h-76.8-79" cx="918.7" cy="2446.0" r="4" fill="#6f6a5e" opacity=".5"/>
-<circle id="h-75.9-82" cx="857.2" cy="2549.9" r="4" fill="#6f6a5e" opacity=".5"/>
-<circle id="h-75.8-85" cx="912.1" cy="2635.7" r="4" fill="#6f6a5e" opacity=".5"/>
-<circle id="h-75.8-88" cx="991.5" cy="2715.2" r="4" fill="#6f6a5e" opacity=".5"/>
-<circle id="h-75.7-91" cx="1069.9" cy="2793.5" r="4" fill="#6f6a5e" opacity=".5"/>
-<circle id="h-75.8-93" cx="1117.6" cy="2921.7" r="4" fill="#6f6a5e" opacity=".5"/>
-<circle id="h-76.3-97" cx="1117.6" cy="3022.6" r="4" fill="#6f6a5e" opacity=".5"/>
-<circle id="h-75.8-101" cx="1117.6" cy="3166.1" r="4" fill="#6f6a5e" opacity=".5"/>
-<circle id="h-79.4-105" cx="1117.6" cy="3304.1" r="4" fill="#6f6a5e" opacity=".5"/>
+<circle id="h-86.1-22" cx="1140.6" cy="1113.8" r="4" fill="#6f6a5e" opacity=".5"/>
+<circle id="h-87.6-25" cx="1032.1" cy="1141.9" r="4" fill="#6f6a5e" opacity=".5"/>
+<circle id="h-83.0-28" cx="923.9" cy="1141.9" r="4" fill="#6f6a5e" opacity=".5"/>
+<circle id="h-84.7-31" cx="815.5" cy="1141.9" r="4" fill="#6f6a5e" opacity=".5"/>
+<circle id="h-88.0-34" cx="702.7" cy="1141.9" r="4" fill="#6f6a5e" opacity=".5"/>
+<circle id="h-85.1-37" cx="590.2" cy="1141.9" r="4" fill="#6f6a5e" opacity=".5"/>
+<circle id="h-84.5-40" cx="499.6" cy="1195.2" r="4" fill="#6f6a5e" opacity=".5"/>
+<circle id="h-81.9-43" cx="497.4" cy="1301.7" r="4" fill="#6f6a5e" opacity=".5"/>
+<circle id="h-81.2-46" cx="497.4" cy="1411.7" r="4" fill="#6f6a5e" opacity=".5"/>
+<circle id="h-80.7-49" cx="497.4" cy="1556.6" r="4" fill="#6f6a5e" opacity=".5"/>
+<circle id="h-78.1-53" cx="497.4" cy="1675.2" r="4" fill="#6f6a5e" opacity=".5"/>
+<circle id="h-77.8-56" cx="497.4" cy="1786.4" r="4" fill="#6f6a5e" opacity=".5"/>
+<circle id="h-76.9-59" cx="497.4" cy="1908.8" r="4" fill="#6f6a5e" opacity=".5"/>
+<circle id="h-78.4-62" cx="510.3" cy="2013.5" r="4" fill="#6f6a5e" opacity=".5"/>
+<circle id="h-79.9-65" cx="587.8" cy="2092.5" r="4" fill="#6f6a5e" opacity=".5"/>
+<circle id="h-81.2-67" cx="675.6" cy="2180.3" r="4" fill="#6f6a5e" opacity=".5"/>
+<circle id="h-79.3-71" cx="775.1" cy="2279.8" r="4" fill="#6f6a5e" opacity=".5"/>
+<circle id="h-80.7-74" cx="854.4" cy="2359.1" r="4" fill="#6f6a5e" opacity=".5"/>
+<circle id="h-76.8-77" cx="918.7" cy="2446.0" r="4" fill="#6f6a5e" opacity=".5"/>
+<circle id="h-75.9-80" cx="857.2" cy="2549.9" r="4" fill="#6f6a5e" opacity=".5"/>
+<circle id="h-75.8-83" cx="912.1" cy="2635.7" r="4" fill="#6f6a5e" opacity=".5"/>
+<circle id="h-75.8-86" cx="991.5" cy="2715.2" r="4" fill="#6f6a5e" opacity=".5"/>
+<circle id="h-75.7-89" cx="1069.9" cy="2793.5" r="4" fill="#6f6a5e" opacity=".5"/>
+<circle id="h-75.8-91" cx="1117.6" cy="2921.7" r="4" fill="#6f6a5e" opacity=".5"/>
+<circle id="h-76.3-95" cx="1117.6" cy="3022.6" r="4" fill="#6f6a5e" opacity=".5"/>
+<circle id="h-75.8-99" cx="1117.6" cy="3166.1" r="4" fill="#6f6a5e" opacity=".5"/>
+<circle id="h-79.4-103" cx="1117.6" cy="3304.1" r="4" fill="#6f6a5e" opacity=".5"/>
 </g>
 <g id="waypoints">
-<circle id="wp-1" cx="1600.2" cy="654.2" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
-<circle id="wp-2" cx="1286.6" cy="967.8" r="9" fill="#fff" stroke="#e84fff" stroke-width="5"/>
-<circle id="wp-3" cx="912.2" cy="1141.9" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
-<circle id="wp-4" cx="498.4" cy="1200.8" r="9" fill="#fff" stroke="#e84fff" stroke-width="5"/>
-<circle id="wp-5" cx="497.4" cy="1644.2" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
-<circle id="wp-6" cx="560.1" cy="2064.8" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
-<circle id="wp-7" cx="873.7" cy="2378.4" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
-<circle id="wp-8" cx="1003.2" cy="2726.9" r="9" fill="#fff" stroke="#e84fff" stroke-width="5"/>
+<circle id="wp-1" cx="1757.0" cy="497.4" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
+<circle id="wp-2" cx="497.4" cy="1633.4" r="9" fill="#fff" stroke="#e84fff" stroke-width="5"/>
+<circle id="wp-3" cx="497.4" cy="1678.5" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
+<circle id="wp-4" cx="497.4" cy="1678.5" r="9" fill="#fff" stroke="#e84fff" stroke-width="5"/>
+<circle id="wp-5" cx="620.7" cy="2125.4" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
+<circle id="wp-6" cx="906.8" cy="2412.2" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
+<circle id="wp-7" cx="1117.6" cy="3301.0" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
+<circle id="wp-8" cx="1117.6" cy="3256.3" r="9" fill="#fff" stroke="#e84fff" stroke-width="5"/>
 <circle id="wp-9" cx="1117.6" cy="3126.0" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
 </g>
 <g id="crossings">
 <line x1="1023.1" y1="1141.9" x2="927.1" y2="1141.9" stroke="#3b6ea8" stroke-width="4" opacity=".45"/>
 <circle id="link-1" cx="927.1" cy="1141.9" r="8" fill="#fff" stroke="#3b6ea8" stroke-width="5"/>
-<line x1="497.4" y1="1644.2" x2="401.4" y2="1644.2" stroke="#3b6ea8" stroke-width="4" opacity=".45"/>
-<circle id="link-2" cx="401.4" cy="1644.2" r="8" fill="#fff" stroke="#3b6ea8" stroke-width="5"/>
-<line x1="912.9" y1="2472.2" x2="816.9" y2="2472.2" stroke="#3b6ea8" stroke-width="4" opacity=".45"/>
-<circle id="link-3" cx="816.9" cy="2472.2" r="8" fill="#fff" stroke="#3b6ea8" stroke-width="5"/>
+<line x1="497.4" y1="1680.1" x2="401.4" y2="1680.1" stroke="#3b6ea8" stroke-width="4" opacity=".45"/>
+<circle id="link-2" cx="401.4" cy="1680.1" r="8" fill="#fff" stroke="#3b6ea8" stroke-width="5"/>
+<line x1="1117.6" y1="3233.2" x2="1021.6" y2="3233.2" stroke="#3b6ea8" stroke-width="4" opacity=".45"/>
+<circle id="link-3" cx="1021.6" cy="3233.2" r="8" fill="#fff" stroke="#3b6ea8" stroke-width="5"/>
 </g>
 </svg>
 
@@ -757,30 +757,30 @@ window.TRAIL_PAGE = { SETTINGS: SETTINGS, WORDS: WORDS, WAYPOINTS: WAYPOINTS,
      there is one card on the site rather than two that drift apart.
      trail-engine.js is everything else a trail page does, and it asks for the
      card the moment it runs, so the card has to be loaded first. -->
-<script src="icons/dials.js?v=9.25"></script>   <!-- the dial drawings icon-life.js animates -->
-<script src="js/icon-life.js?v=9.25"></script>
-<script src="js/waypoint-card.js?v=9.25"></script>
+<script src="icons/dials.js?v=9.26"></script>   <!-- the dial drawings icon-life.js animates -->
+<script src="js/icon-life.js?v=9.26"></script>
+<script src="js/waypoint-card.js?v=9.26"></script>
 <!-- the line from a card to its place on the map. The main map draws the same
      one, from the same file, so the two cannot drift apart. -->
-<script src="js/leader-line.js?v=9.25"></script>
-<script src="js/trail-engine.js?v=9.25"></script>
+<script src="js/leader-line.js?v=9.26"></script>
+<script src="js/trail-engine.js?v=9.26"></script>
 <!-- Neither of these is needed to read a trail, and neither can break one:
      both wait for the engine to say it is ready and reach it only through
      window.TRAIL. Drop either <script> and the page loses that one feature
      and nothing else. -->
-<script src="js/tour-pace.js?v=9.25"></script>
-<script src="js/tour-edge.js?v=9.25"></script>
-<script src="js/remembers.js?v=9.25"></script>
-<script src="js/trail-graph.js?v=9.25"></script>
+<script src="js/tour-pace.js?v=9.26"></script>
+<script src="js/tour-edge.js?v=9.26"></script>
+<script src="js/remembers.js?v=9.26"></script>
+<script src="js/trail-graph.js?v=9.26"></script>
 <!-- THE PEOPLE ON THE TRAIL. players.js holds the drawings, inlined rather
      than fetched because fetch() does not work on file:// and this site is
      checked by double-clicking; player-rig.js is what makes a drawing move.
      Both are silent on their own — nothing happens until somebody asks for a
      player by name, and the rider on the compass is the only one who does yet.
      It asks TRAIL for the walk; nothing in the engine knows it exists. -->
-<script src="js/players.js?v=9.25"></script>
-<script src="js/player-rig.js?v=9.25"></script>
-<script src="js/cyclist.js?v=9.25"></script>
-<script src="js/autoplay.js?v=9.25"></script>
+<script src="js/players.js?v=9.26"></script>
+<script src="js/player-rig.js?v=9.26"></script>
+<script src="js/cyclist.js?v=9.26"></script>
+<script src="js/autoplay.js?v=9.26"></script>
 </body>
 </html>

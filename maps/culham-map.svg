@@ -490,8 +490,8 @@
 <circle id="h-100.4-112" cx="3292.1" cy="3042.9" r="4" fill="#6f6a5e" opacity=".5"/>
 </g>
 <g id="waypoints">
-<circle id="wp-1" cx="839.3" cy="1243.1" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
-<circle id="wp-2" cx="1699.6" cy="1570.4" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
+<circle id="wp-1" cx="648.6" cy="835.6" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
+<circle id="wp-2" cx="3287.1" cy="3042.9" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
 <circle id="wp-3" cx="2454.0" cy="2324.8" r="9" fill="#fff" stroke="#e84fff" stroke-width="5"/>
 <circle id="wp-4" cx="3382.6" cy="2671.9" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
 </g>

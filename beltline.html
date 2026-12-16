@@ -1,9 +1,9 @@
 <!doctype html>
-<!-- Happy Trails v9.25 — built 2026-12-14 20:08 -->
+<!-- Happy Trails v9.26 — built 2026-12-16 13:16 -->
 <html lang="en">
 <!-- ═════════════════════════════════════════════════════════════════════════════
      The Beltline — a trail page
-     version 3.2
+     version 3.3
 
      Written, not invented: the words, the photographs and the
      heights on this page are real.
@@ -27,15 +27,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>The Beltline — Happy Trails</title>
 <meta name="description" content="A mixed-use trail following the path of the former Toronto Belt Line Railway, which operated for about seventy years. The eastern half, through Mt. Pleasant Cemetery and down Mud Creek to the Brickworks, is the best of it.">
-<link rel="stylesheet" href="happy-trails.css?v=9.25">
+<link rel="stylesheet" href="happy-trails.css?v=9.26">
 <!-- how this page looks when someone shares the link, and in a browser tab.
      The image is 1200x630, which is the shape every one of them crops to.
      The addresses have to be absolute: a relative og:image is ignored by most
      scrapers, so a preview that looks right locally comes out blank in Slack.
      They are all built from BASE in paths.py — change it there. -->
-<link rel="icon" href="favicon.svg?v=9.25" type="image/svg+xml">
-<link rel="alternate icon" href="favicon-32.png?v=9.25" sizes="32x32">
-<link rel="apple-touch-icon" href="favicon-180.png?v=9.25">
+<link rel="icon" href="favicon.svg?v=9.26" type="image/svg+xml">
+<link rel="alternate icon" href="favicon-32.png?v=9.26" sizes="32x32">
+<link rel="apple-touch-icon" href="favicon-180.png?v=9.26">
 <meta name="theme-color" content="#1d2124">
 <link rel="canonical" href="https://happytrailstoronto.com/beltline.html">
 <meta property="og:type" content="website">
@@ -52,7 +52,7 @@
 <meta name="twitter:image" content="https://happytrailstoronto.com/social/beltline.jpg">
 <!-- Counting visits. Inert until analytics.js names a provider —
      one file, one line, every page. -->
-<script src="js/analytics.js?v=9.25" defer></script>
+<script src="js/analytics.js?v=9.26" defer></script>
 </head>
 <body>
 
@@ -65,7 +65,7 @@
    Only what differs from the defaults in trail-engine.js.                  */
 
 const SETTINGS = {
-  version:        "3.2",
+  version:        "3.3",
   trailLength:    9.6,
   mediaFolder:    "waypoint media/Beltline/",
   mapFile:        "maps/beltline-map.svg",
@@ -111,7 +111,7 @@ const WAYPOINTS = [
     title:  "Bit of a rough start",
     metres: 153,
     north:  0,
-    mapLink: "https://www.google.com/maps/@43.6948874,-79.4652451,17z",
+    mapLink: "https://www.google.com/maps/@43.694508,-79.465334,17z",
     media:  [
                { src: "vids/demo video (1).mp4", caption: "The western end, as it is" },
                { src: "watercolor/Beltline (6).jpg", caption: "The same view, tidied up" },
@@ -126,7 +126,7 @@ const WAYPOINTS = [
     metres: 167,
     north:  0,
     isMainMapFeatured: true,
-    mapLink: "https://www.google.com/maps/@43.695260,-79.287943,17z",
+    mapLink: "https://www.google.com/maps/@43.698115,-79.461697,17z",
     media:  [
                { src: "vids/demo video (1).mp4", caption: "Looking east from the air" },
                { src: "watercolor/Beltline (24).jpg", caption: "" },
@@ -140,7 +140,7 @@ const WAYPOINTS = [
     title:  "Missing crosswalk",
     metres: 170,
     north:  0,
-    mapLink: "https://www.google.com/maps/@43.731675,-79.554614,17z",
+    mapLink: "https://www.google.com/maps/@43.700454,-79.446024,17z",
     kind:   "wishful",  cost: "low",  priority: "high",
     media:  [
                { before: "watercolor/Beltline (75).jpg", after: "watercolor/Beltline (57).jpg", caption: "Ronald Ave, with nowhere marked to cross" } ],
@@ -153,7 +153,7 @@ const WAYPOINTS = [
     title:  "Bridge over Dufferin St.",
     metres: 170,
     north:  0,
-    mapLink: "https://www.google.com/maps/@43.623286,-79.524788,17z",
+    mapLink: "https://www.google.com/maps/@43.701243,-79.442716,17z",
     media:  [
                { src: "vids/demo video (1).mp4", caption: "Marlee Ave, from the air" },
                { src: "watercolor/Beltline (22).jpg", caption: "The trail through the houses" },
@@ -167,7 +167,7 @@ const WAYPOINTS = [
     title:  "Marlee Ave",
     metres: 170,
     north:  0,
-    mapLink: "https://www.google.com/maps/@43.656922,-79.388505,17z",
+    mapLink: "https://www.google.com/maps/@43.702702,-79.436499,17z",
     media:  [
                { src: "watercolor/Beltline (65).jpg", caption: "Where the trail stops" },
                { src: "watercolor/Beltline (29).jpg", caption: "Where it could carry on" },
@@ -181,7 +181,7 @@ const WAYPOINTS = [
     title:  "Allan Rd",
     metres: 160,
     north:  0,
-    mapLink: "https://www.google.com/maps/@43.778848,-79.305572,17z",
+    mapLink: "https://www.google.com/maps/@43.704371,-79.429435,17z",
     media:  [
                { src: "vids/demo video (1).mp4", caption: "The gap, fifty years on" },
                { src: "watercolor/Beltline (56).jpg", caption: "As it is today" },
@@ -196,7 +196,7 @@ const WAYPOINTS = [
     title:  "Old Park crossing",
     metres: 149,
     north:  0,
-    mapLink: "https://www.google.com/maps/@43.614829,-79.524791,17z",
+    mapLink: "https://www.google.com/maps/@43.703635,-79.420486,17z",
     kind:   "wishful",  cost: "medium",  priority: "medium",
     media:  [
                { before: "watercolor/Beltline (60).jpg", after: "watercolor/Beltline (66).jpg", caption: "The crosswalk, awkwardly placed" } ],
@@ -208,7 +208,7 @@ const WAYPOINTS = [
     title:  "Wait for a gap",
     metres: 150,
     north:  0,
-    mapLink: "https://www.google.com/maps/@43.772599,-79.628463,17z",
+    mapLink: "https://www.google.com/maps/@43.700611,-79.413043,17z",
     media:  [
                { src: "vids/demo video (1).mp4", caption: "The island, as built" },
                { src: "watercolor/Beltline (46).jpg", caption: "A crosswalk instead" },
@@ -223,7 +223,7 @@ const WAYPOINTS = [
     title:  "Bridge over Yonge St.",
     metres: 155,
     north:  0,
-    mapLink: "https://www.google.com/maps/@43.593067,-79.270462,17z",
+    mapLink: "https://www.google.com/maps/@43.697490,-79.403918,17z",
     media:  [
                { src: "vids/demo video (1).mp4", caption: "Over Yonge" },
                { src: "watercolor/Beltline (32).jpg", caption: "The gate into Mt. Pleasant" },
@@ -238,7 +238,7 @@ const WAYPOINTS = [
     metres: 144,
     north:  0,
     isMainMapFeatured: true,
-    mapLink: "https://www.google.com/maps/@43.789482,-79.340413,17z",
+    mapLink: "https://www.google.com/maps/@43.695984,-79.394346,17z",
     media:  [
                { src: "watercolor/Beltline (15).jpg", caption: "Through the cemetery" },
                { src: "watercolor/Beltline (14).jpg", caption: "The sign, mostly worn away" },
@@ -252,7 +252,7 @@ const WAYPOINTS = [
     title:  "Moore crossing",
     metres: 138,
     north:  0,
-    mapLink: "https://www.google.com/maps/@43.787313,-79.379398,17z",
+    mapLink: "https://www.google.com/maps/@43.697389,-79.385552,17z",
     kind:   "wishful",  cost: "high",  priority: "low",
     media:  [
                { before: "watercolor/Beltline (1).jpg", after: "watercolor/Beltline (10).jpg", caption: "A simple crosswalk, and it works" } ],
@@ -265,7 +265,7 @@ const WAYPOINTS = [
     title:  "Mud Creek",
     metres: 99,
     north:  0,
-    mapLink: "https://www.google.com/maps/@43.826524,-79.292479,17z",
+    mapLink: "https://www.google.com/maps/@43.693075,-79.376432,17z",
     media:  [
                { src: "watercolor/Beltline (18).jpg", caption: "Dropping toward the Don" },
                { src: "watercolor/Beltline (30).jpg", caption: "In the trees" },
@@ -280,7 +280,7 @@ const WAYPOINTS = [
     metres: 84,
     north:  0,
     isMainMapFeatured: true,
-    mapLink: "https://www.google.com/maps/@43.679644,-79.235130,17z",
+    mapLink: "https://www.google.com/maps/@43.684199,-79.367047,17z",
     media:  [
                { src: "vids/demo video (1).mp4", caption: "The Brickworks from above" },
                { src: "watercolor/Beltline (48).jpg", caption: "With the connections it deserves" },
@@ -296,7 +296,7 @@ const WAYPOINTS = [
     title:  "Test stop, on the trail",
     metres: 170,
     north:  0,
-    mapLink: "https://www.google.com/maps/@43.671788,-79.153432,17z",
+    mapLink: "https://www.google.com/maps/@43.699132,-79.452722,17z",
     media:  [
                { src: "vids/demo video (1).mp4", caption: "" },
                { src: "watercolor/Beltline (74).jpg", caption: "" },
@@ -309,7 +309,7 @@ const WAYPOINTS = [
     title:  "Proposed crossing",
     metres: 165,
     north:  0,
-    mapLink: "https://www.google.com/maps/@43.696484,-79.325445,17z",
+    mapLink: "https://www.google.com/maps/@43.703271,-79.434146,17z",
     kind:   "wishful",  cost: "low",  priority: "medium",
     media:  [
                { before: "watercolor/Beltline (76).jpg", after: "watercolor/Beltline (17).jpg", caption: "" } ],
@@ -321,7 +321,7 @@ const WAYPOINTS = [
     title:  "The long bypass",
     metres: 148,
     north:  0,
-    mapLink: "https://www.google.com/maps/@43.698975,-79.306053,17z",
+    mapLink: "https://www.google.com/maps/@43.701831,-79.416613,17z",
     kind:   "wishful",  cost: "high",  priority: "medium",
     media:  [
                { before: "watercolor/Beltline (63).jpg", after: "watercolor/Beltline (16).jpg", caption: "" } ],
@@ -333,7 +333,7 @@ const WAYPOINTS = [
     title:  "The spur, first idea",
     metres: 101,
     north:  0,
-    mapLink: "https://www.google.com/maps/@43.802985,-79.507645,17z",
+    mapLink: "https://www.google.com/maps/@43.693340,-79.377141,17z",
     kind:   "wishful",  cost: "medium",  priority: "low",
     media:  [
                { before: "watercolor/Beltline (62).jpg", after: "watercolor/Beltline (42).jpg", caption: "" } ],
@@ -345,7 +345,7 @@ const WAYPOINTS = [
     title:  "The loop, north side",
     metres: 103,
     north:  0,
-    mapLink: "https://www.google.com/maps/@43.689643,-79.440973,17z",
+    mapLink: "https://www.google.com/maps/@43.695318,-79.380915,17z",
     kind:   "wishful",  cost: "medium",  priority: "high",
     media:  [
                { before: "watercolor/Beltline (11).jpg", after: "watercolor/Beltline (19).jpg", caption: "" } ],
@@ -357,7 +357,7 @@ const WAYPOINTS = [
     title:  "Nonsense corner",
     metres: 103,
     north:  0,
-    mapLink: "https://www.google.com/maps/@43.829838,-79.394868,17z",
+    mapLink: "https://www.google.com/maps/@43.695318,-79.380915,17z",
     kind:   "wishful",  cost: "low",  priority: "low",
     media:  [
                { before: "watercolor/Beltline (7).jpg", after: "watercolor/Beltline (64).jpg", caption: "" } ],
@@ -369,7 +369,7 @@ const WAYPOINTS = [
     title:  "The loop, east side",
     metres: 102,
     north:  0,
-    mapLink: "https://www.google.com/maps/@43.846348,-79.503885,17z",
+    mapLink: "https://www.google.com/maps/@43.693460,-79.377431,17z",
     kind:   "wishful",  cost: "high",  priority: "medium",
     media:  [
                { before: "watercolor/Beltline (43).jpg", after: "watercolor/Beltline (51).jpg", caption: "" } ],
@@ -983,30 +983,30 @@ window.TRAIL_PAGE = { SETTINGS: SETTINGS, WORDS: WORDS, WAYPOINTS: WAYPOINTS,
      there is one card on the site rather than two that drift apart.
      trail-engine.js is everything else a trail page does, and it asks for the
      card the moment it runs, so the card has to be loaded first. -->
-<script src="icons/dials.js?v=9.25"></script>   <!-- the dial drawings icon-life.js animates -->
-<script src="js/icon-life.js?v=9.25"></script>
-<script src="js/waypoint-card.js?v=9.25"></script>
+<script src="icons/dials.js?v=9.26"></script>   <!-- the dial drawings icon-life.js animates -->
+<script src="js/icon-life.js?v=9.26"></script>
+<script src="js/waypoint-card.js?v=9.26"></script>
 <!-- the line from a card to its place on the map. The main map draws the same
      one, from the same file, so the two cannot drift apart. -->
-<script src="js/leader-line.js?v=9.25"></script>
-<script src="js/trail-engine.js?v=9.25"></script>
+<script src="js/leader-line.js?v=9.26"></script>
+<script src="js/trail-engine.js?v=9.26"></script>
 <!-- Neither of these is needed to read a trail, and neither can break one:
      both wait for the engine to say it is ready and reach it only through
      window.TRAIL. Drop either <script> and the page loses that one feature
      and nothing else. -->
-<script src="js/tour-pace.js?v=9.25"></script>
-<script src="js/tour-edge.js?v=9.25"></script>
-<script src="js/remembers.js?v=9.25"></script>
-<script src="js/trail-graph.js?v=9.25"></script>
+<script src="js/tour-pace.js?v=9.26"></script>
+<script src="js/tour-edge.js?v=9.26"></script>
+<script src="js/remembers.js?v=9.26"></script>
+<script src="js/trail-graph.js?v=9.26"></script>
 <!-- THE PEOPLE ON THE TRAIL. players.js holds the drawings, inlined rather
      than fetched because fetch() does not work on file:// and this site is
      checked by double-clicking; player-rig.js is what makes a drawing move.
      Both are silent on their own — nothing happens until somebody asks for a
      player by name, and the rider on the compass is the only one who does yet.
      It asks TRAIL for the walk; nothing in the engine knows it exists. -->
-<script src="js/players.js?v=9.25"></script>
-<script src="js/player-rig.js?v=9.25"></script>
-<script src="js/cyclist.js?v=9.25"></script>
-<script src="js/autoplay.js?v=9.25"></script>
+<script src="js/players.js?v=9.26"></script>
+<script src="js/player-rig.js?v=9.26"></script>
+<script src="js/cyclist.js?v=9.26"></script>
+<script src="js/autoplay.js?v=9.26"></script>
 </body>
 </html>

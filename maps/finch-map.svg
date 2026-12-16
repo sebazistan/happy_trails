@@ -584,13 +584,13 @@
 </g>
 <g id="waypoints">
 <circle id="wp-1" cx="768.6" cy="1666.8" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
-<circle id="wp-2" cx="1388.6" cy="1458.4" r="9" fill="#fff" stroke="#e84fff" stroke-width="5"/>
-<circle id="wp-3" cx="1970.2" cy="1164.7" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
-<circle id="wp-4" cx="2585.3" cy="959.1" r="9" fill="#fff" stroke="#e84fff" stroke-width="5"/>
-<circle id="wp-5" cx="3155.3" cy="1146.6" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
-<circle id="wp-6" cx="3628.5" cy="857.6" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
-<circle id="wp-7" cx="4222.7" cy="590.8" r="9" fill="#fff" stroke="#e84fff" stroke-width="5"/>
-<circle id="wp-8" cx="4852.2" cy="420.0" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
+<circle id="wp-2" cx="887.7" cy="1654.3" r="9" fill="#fff" stroke="#e84fff" stroke-width="5"/>
+<circle id="wp-3" cx="1996.2" cy="1138.7" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
+<circle id="wp-4" cx="1996.2" cy="1138.7" r="9" fill="#fff" stroke="#e84fff" stroke-width="5"/>
+<circle id="wp-5" cx="2968.7" cy="1013.5" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
+<circle id="wp-6" cx="3975.4" cy="658.2" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
+<circle id="wp-7" cx="3975.4" cy="658.2" r="9" fill="#fff" stroke="#e84fff" stroke-width="5"/>
+<circle id="wp-8" cx="5147.3" cy="420.0" r="9" fill="#fff" stroke="#4ecf4e" stroke-width="5"/>
 </g>
 <g id="crossings">
 <line x1="1703.5" y1="1369.8" x2="1607.5" y2="1369.8" stroke="#3b6ea8" stroke-width="4" opacity=".45"/>
